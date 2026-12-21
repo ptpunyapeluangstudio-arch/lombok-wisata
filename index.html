@@ -91,6 +91,31 @@ input,select,textarea{font:16px "DM Sans",sans-serif;min-height:48px;padding:10p
 @media(max-width:900px){.search{grid-template-columns:repeat(2,minmax(0,1fr))}.search .btn{grid-column:1/-1}}
 @media(max-width:480px){.search{grid-template-columns:1fr}.stabs{gap:0 12px}.stabs button{font-size:14px}}
 
+/* airport banner */
+.air-band{padding-top:0}
+.ab{position:relative;overflow:hidden;border-radius:28px;min-height:400px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;background:#eaf3ff;box-shadow:0 24px 50px rgba(14,42,110,.14)}
+.ab>img.photo{left:32%;width:68%;object-position:center 45%}
+.ab .fade{position:absolute;inset:0;background:linear-gradient(90deg,#f4f9ff 0%,#f4f9ff 34%,rgba(244,249,255,.75) 46%,rgba(244,249,255,0) 64%)}
+.ab .path{position:absolute;left:30%;top:26px;width:260px;height:70px;color:var(--blue)}
+.ab .txt{position:relative;padding:54px 0 40px clamp(24px,4vw,56px)}
+.ab h2{font-size:clamp(32px,3.6vw,48px)}
+.ab h2 em{font-style:italic;color:var(--orange)}
+.ab .pill{display:inline-flex;align-items:center;gap:8px;margin:16px 0 22px;padding:8px 16px;border-radius:999px;background:#ffc53d;color:#0e2a6e;font-weight:700;font-size:15px}
+.ab .pill svg{width:18px;height:18px}
+.ab ul{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:14px 30px}
+.ab li{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;color:#0e2a6e}
+.ab li svg{flex:none;width:44px;height:44px;padding:11px;border-radius:50%;background:#fff;color:var(--blue);box-shadow:0 6px 16px rgba(20,99,243,.12)}
+.ab .acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.ab .acts .script{font-size:21px;color:#0e2a6e}
+.ab .routes{position:relative;z-index:1;justify-self:end;align-self:end;margin:0 28px 28px 0;width:min(300px,100%);padding:18px 20px;border-radius:20px;background:rgba(10,32,92,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;border:1px solid rgba(255,255,255,.22)}
+.ab .routes b{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffd166;margin-bottom:10px}
+.ab .routes p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:8px 0;border-top:1px solid rgba(255,255,255,.16);font-size:15px}
+.ab .routes p span:last-child{font-weight:700;white-space:nowrap}
+.ab .routes small{display:block;margin-top:8px;font-size:12px;opacity:.75}
+.ab .corner{position:absolute;right:-60px;bottom:-60px;width:150px;height:150px;border-radius:50%;background:var(--orange);opacity:.95}
+@media(max-width:900px){.ab{grid-template-columns:1fr}.ab>img.photo{left:0;width:100%;top:auto;height:340px;bottom:0}.ab .fade{background:linear-gradient(180deg,#f4f9ff 0%,#f4f9ff calc(100% - 360px),rgba(244,249,255,0) calc(100% - 280px))}.ab .txt{padding:46px 24px 24px}.ab .routes{justify-self:end;width:min(340px,calc(100% - 36px));margin:110px 18px 18px}.ab .path{left:auto;right:10px;top:14px;width:180px}}
+@media(max-width:520px){.ab ul{grid-template-columns:1fr}.ab .path{display:none}}
+
 /* trust tiles */
 .trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:calc(1240px + 10vw);margin:36px auto 0;padding-inline:max(5vw,16px)}
 .trust div{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
@@ -275,6 +300,21 @@ footer a{text-decoration:none}footer a:hover{color:var(--blue)}
   <div class="svc" id="svc"></div>
 </div></section>
 
+<section class="band air-band" id="bandara" aria-label="Antar-jemput bandara"><div class="wrap"><div class="ab">
+  <img class="photo" src="img/hero-mandalika.jpg" alt="" loading="lazy">
+  <div class="fade"></div>
+  <svg class="path" viewBox="0 0 260 70" fill="none" aria-hidden="true"><path d="M4 60C60 66 120 52 190 26" stroke="currentColor" stroke-width="2" stroke-dasharray="5 7" opacity=".55"/><g transform="translate(196 6) rotate(-18)" fill="currentColor"><path d="M30 14.5 17 12 9 0H4l4.5 12L0 13l-3-4h-3l2 6-2 6h3l3-4 8.5 1L4 30h5l8-12 13-2.5c1.2-.2 1.2-.8 0-1Z"/></g></svg>
+  <div class="txt">
+    <p class="kick">Layanan bandara</p>
+    <h2>Antar-jemput <em>Bandara Lombok</em></h2>
+    <div class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Bandara Internasional Lombok (LOP), Praya</div>
+    <ul id="ab-feat"></ul>
+    <div class="acts"><a class="btn orange arr" id="ab-wa" target="_blank" rel="noopener">Pesan antar-jemput</a><span class="script">Perjalanan nyaman dimulai dari bandara</span></div>
+  </div>
+  <div class="corner" aria-hidden="true"></div>
+  <div class="routes"><b>Estimasi dari bandara</b><p><span>Kuta Mandalika</span><span>± 30 menit</span></p><p><span>Mataram</span><span>± 1 jam</span></p><p><span>Senggigi</span><span>± 1,5 jam</span></p><p><span>Pelabuhan Bangsal</span><span>± 2 jam</span></p><small>Waktu tempuh tergantung lalu lintas.</small></div>
+</div></div></section>
+
 <section class="band deals-band" id="paket"><div class="wrap">
   <div class="head">
     <div><p class="kick">Paket populer</p><h2>Paket wisata Lombok &amp; sekitarnya</h2><p class="lead">Harga per orang, sudah termasuk transport, driver lokal dan tiket masuk.</p></div>
@@ -419,6 +459,9 @@ $('stack3').innerHTML=[['tanjung-aan','Tanjung Aan'],['gili-sekotong','Gili Seko
 
 /* ---------- icons ---------- */
 const I={
+  users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>',
+  bag:'<rect x="5" y="7" width="14" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M9 11v5M15 11v5M8 20v1M16 20v1"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   tag:'<path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4Z"/><circle cx="7.5" cy="7.5" r="1.2"/>',
   plane:'<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2Z"/>',
   wallet:'<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>',
@@ -520,6 +563,8 @@ drawRent();
 /* ---------- about art: mobil di jalan pantai menuju Rinjani ---------- */
 
 /* ---------- features ---------- */
+$('ab-feat').innerHTML=[['clock','Dijemput tepat waktu'],['bag','Bagasi muat banyak'],['users','Keluarga & rombongan'],['shield','Praktis & aman']].map(([i,t])=>`<li>${ico(i)}${t}</li>`).join('');
+$('ab-wa').href=waLink('Halo Lombok Wisata, saya mau pesan antar-jemput bandara Lombok. Tanggal & jam mendarat: ..., tujuan: ..., jumlah orang: ...');
 $('feat').innerHTML=[['map','Itinerary bisa custom'],['key','Mobil & motor siap pakai'],['chat','Admin responsif via WhatsApp'],['plane','Antar-jemput bandara & hotel']].map(([i,t])=>`<li>${ico(i)}${t}</li>`).join('');
 
 /* ---------- destinations mosaic ---------- */
