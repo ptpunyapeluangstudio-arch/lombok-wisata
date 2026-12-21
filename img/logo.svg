@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 90" role="img" aria-label="Lombok Wisata, Tour &amp; Rental Lombok">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a9bff"/><stop offset="1" stop-color="#0a3aa8"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1463f3"/><stop offset=".55" stop-color="#8cc8ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  </defs>
+  <g transform="translate(4 13)">
+    <circle cx="48" cy="32" r="27" fill="url(#g)"/>
+    <path d="M41 15v26h15" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 50C32 42 52 32 82 22C62 34 42 46 26 54C22 55 19 53 18 50Z" fill="url(#s)"/>
+    <g transform="translate(12 47) rotate(-112) scale(.72) translate(-12 -12)" fill="#1463f3"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></g>
+  </g>
+  <text x="96" y="50" font-family="Plus Jakarta Sans, Montserrat, Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="-.4" fill="#0e2a6e">Lombok <tspan fill="#1463f3">Wisata</tspan></text>
+  <text x="98" y="72" font-family="Plus Jakarta Sans, Montserrat, Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="4.2" fill="#1463f3">TOUR &amp; RENTAL LOMBOK</text>
+</svg>
