@@ -83,7 +83,7 @@ nav a{text-decoration:none;padding:24px 0;border-bottom:3px solid transparent}na
 .stabs button i{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;font-style:normal}
 .stabs button i svg{width:20px;height:20px}
 .stabs button[aria-pressed=true]{color:var(--blue);border-color:var(--blue)}
-.stabs button:nth-child(1) i{background:#e7efff;color:#1463f3}.stabs button:nth-child(2) i{background:#e6f8ee;color:#16a34a}.stabs button:nth-child(3) i{background:#fff0e6;color:#ff7a1a}.stabs button:nth-child(4) i{background:#f2ebff;color:#7c3aed}
+.stabs button i{background:var(--tint);color:var(--blue)}.stabs button[aria-pressed=true] i{background:var(--blue);color:#fff}
 .search label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mute)}
 .search label span{display:flex;align-items:center;gap:8px}.search label svg{width:16px;height:16px;color:var(--blue)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -94,8 +94,7 @@ input,select,textarea{font:16px "DM Sans",sans-serif;min-height:48px;padding:10p
 /* trust tiles */
 .trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:calc(1240px + 10vw);margin:36px auto 0;padding-inline:max(5vw,16px)}
 .trust div{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
-.trust svg{flex:none;width:48px;height:48px;padding:12px;border-radius:14px;color:#fff}
-.trust div:nth-child(1) svg{background:#f59e0b}.trust div:nth-child(2) svg{background:#16a34a}.trust div:nth-child(3) svg{background:#1463f3}.trust div:nth-child(4) svg{background:#7c3aed}
+.trust svg{flex:none;width:48px;height:48px;padding:12px;border-radius:14px;background:var(--tint);color:var(--blue)}
 .trust b{display:block;font-size:15px}.trust span{font-size:14px;color:var(--mute)}
 @media(max-width:900px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.trust{grid-template-columns:1fr}}
 
@@ -104,8 +103,8 @@ input,select,textarea{font:16px "DM Sans",sans-serif;min-height:48px;padding:10p
 @media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.svc{grid-template-columns:1fr}}
 .sv{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s,box-shadow .2s}
 .sv:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(20,99,243,.14);border-color:var(--blue)}
-.sv i{display:grid;place-items:center;width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,#2f7bff,#0a3aa8)}
-.sv:nth-child(2) i{background:linear-gradient(135deg,#ff9a3c,#f05a0a)}.sv:nth-child(3) i{background:linear-gradient(135deg,#22c55e,#15803d)}.sv:nth-child(4) i{background:linear-gradient(135deg,#a855f7,#6d28d9)}
+.sv i{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:var(--tint);color:var(--blue);transition:background .2s,color .2s}.sv i svg{width:28px;height:28px}.sv:hover i{background:var(--blue);color:#fff}
+
 .sv i svg{width:42px;height:42px}
 .sv p{margin:0;color:var(--mute);font-size:15px}
 .sv .from{margin-top:auto;padding-top:8px;font-size:14px;color:var(--mute)}.sv .from b{font-size:19px;color:var(--blue)}
@@ -420,15 +419,19 @@ $('stack3').innerHTML=[['tanjung-aan','Tanjung Aan'],['gili-sekotong','Gili Seko
 
 /* ---------- icons ---------- */
 const I={
-  tag:'<path d="M3 3h8l10 10-8 8L3 11Zm4 2.5A1.5 1.5 0 1 0 7 8.5 1.5 1.5 0 0 0 7 5.5Z"/>',
-  plane:'<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5Z"/>',
-  wallet:'<path d="M3 6a2 2 0 0 1 2-2h13v3h1a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm13 7a1.5 1.5 0 1 0 3 0 1.5 1.5 0 0 0-3 0Z"/>',
-  map:'<path d="M9 3 3 5v16l6-2 6 2 6-2V3l-6 2Zm0 2.2 6 2v13.6l-6-2Z"/>',
-  key:'<path d="M14 2a6 6 0 0 0-5.7 7.9L2 16.2V22h5.8v-2.6h2.6v-2.6h2.6l1.9-1.9A6 6 0 1 0 14 2Zm2 6a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/>',
-  chat:'<path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2Z"/>',
-  shield:'<path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5Zm-1.2 14L7 12.2l1.4-1.4 2.4 2.4 4.8-4.8 1.4 1.4Z"/>'
+  tag:'<path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4Z"/><circle cx="7.5" cy="7.5" r="1.2"/>',
+  plane:'<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2Z"/>',
+  wallet:'<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>',
+  map:'<path d="M14.1 6.3 9.9 4.2a2 2 0 0 0-1.8 0L3.6 6.4A1 1 0 0 0 3 7.3v12.1a1 1 0 0 0 1.4.9l3.7-1.9a2 2 0 0 1 1.8 0l4.2 2.1a2 2 0 0 0 1.8 0l4.5-2.2a1 1 0 0 0 .6-.9V5.3a1 1 0 0 0-1.4-.9l-3.7 1.9a2 2 0 0 1-1.8 0Z"/><path d="M15 6.8v14M9 3.2v14"/>',
+  key:'<path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4M21 2l-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/>',
+  chat:'<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
+  shield:'<path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.7 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/>',
+  mountain:'<path d="m2 20 6.5-10.5 4 6 3-4L22 20Z"/><circle cx="17" cy="5.5" r="2.2"/>',
+  car:'<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>',
+  wheel:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2"/><path d="M3.5 10.5c5-1.6 12-1.6 17 0M12 14.2V21M10 13.2l-6 3.6M14 13.2l6 3.6"/>',
+  scooter:'<circle cx="5.5" cy="17" r="2.5"/><circle cx="18.5" cy="17" r="2.5"/><path d="M8 17h8.2M18.5 14.5 15.5 5H13M3 14c.4-2.3 2.3-4 4.7-4H11l1 3.5h4.2"/>'
 };
-const ico=k=>`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${I[k]}</svg>`;
+const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
 $('trust').innerHTML=[['shield','Tim lokal Lombok','Paham rute & waktu terbaik'],['tag','Harga jelas','Tanpa biaya tersembunyi'],['plane','Antar-jemput bandara','Dijemput di bandara Lombok'],['wallet','Bayar DP 30%','Pelunasan di Lombok']].map(([i,b,s])=>`<div>${ico(i)}<p style="margin:0"><b>${b}</b><span>${s}</span></p></div>`).join('');
 
 /* ---------- vehicles data (harga dari klien) ---------- */
@@ -464,12 +467,11 @@ const P=[
 ];
 
 /* ---------- services ---------- */
-const svIcon=v=>`<svg viewBox="40 20 210 100">${veh(v)}</svg>`;
 $('svc').innerHTML=[
-  ['#paket','',`<svg viewBox="0 0 40 40"><path d="M4 30c8-4 24-4 32 0" stroke="#fff" stroke-width="3" fill="none"/><path d="M8 27l10-14 5 6 3-3 7 11Z" fill="#fff"/><circle cx="30" cy="10" r="4" fill="#f4b740"/></svg>`,'Paket wisata Lombok','Tour harian dan paket menginap ke Gili, Lombok Selatan, air terjun dan Rinjani.',`mulai <b>${rp(Math.min(...P.map(p=>p.p)))}</b> /orang`],
-  ['#sewa','lepas',svIcon({k:'mpv',col:'#ffffff'}),'Sewa mobil lepas kunci','Setir sendiri, bebas atur rute. Mobil diantar ke bandara atau hotel.',`mulai <b>${rp(min('lepas'))}</b> /hari`],
-  ['#sewa','driver',`<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="20" cy="20" r="4" fill="#f4b740"/><path d="M5 18c8-3 22-3 30 0M20 24v11" stroke="#fff" stroke-width="3.5" fill="none"/></svg>`,'Sewa mobil + driver','Driver lokal yang paham rute wisata. Harga sudah termasuk driver.',`mulai <b>${rp(min('driver'))}</b> /hari`],
-  ['#sewa','motor',svIcon({k:'scoot',col:'#f4b740'}),'Sewa motor','Matic untuk keliling Senggigi, Kuta atau Mataram.',`mulai <b>${rp(min('motor'))}</b> /hari`],
+  ['#paket','',ico('mountain'),'Paket wisata Lombok','Tour harian dan paket menginap ke Gili, Lombok Selatan, air terjun dan Rinjani.',`mulai <b>${rp(Math.min(...P.map(p=>p.p)))}</b> /orang`],
+  ['#sewa','lepas',ico('car'),'Sewa mobil lepas kunci','Setir sendiri, bebas atur rute. Mobil diantar ke bandara atau hotel.',`mulai <b>${rp(min('lepas'))}</b> /hari`],
+  ['#sewa','driver',ico('wheel'),'Sewa mobil + driver','Driver lokal yang paham rute wisata. Harga sudah termasuk driver.',`mulai <b>${rp(min('driver'))}</b> /hari`],
+  ['#sewa','motor',ico('scooter'),'Sewa motor','Matic untuk keliling Senggigi, Kuta atau Mataram.',`mulai <b>${rp(min('motor'))}</b> /hari`],
 ].map(([h,s,i,t,d,f])=>`<a class="sv" href="${h}"${s?` data-svc="${s}"`:''}><i>${i}</i><h3>${t}</h3><p>${d}</p><div class="from">${f}</div></a>`).join('');
 
 /* ---------- package slider ---------- */
@@ -557,7 +559,7 @@ $('pesan').addEventListener('submit',e=>{
 
 /* ---------- finder ---------- */
 const ST=[['paket','Paket wisata','<path d="M9 3 3 5v16l6-2 6 2 6-2V3l-6 2Zm0 2.2 6 2v13.6l-6-2Z"/>'],['lepas','Mobil lepas kunci','<path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v5h-2v2h-3v-2H8v2H5v-2H3v-5a2 2 0 0 1 2-2Zm2.2 0h9.6l-1-3H8.2ZM7 15.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm10 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/>'],['driver','Mobil + driver','<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2a8 8 0 0 1 7.7 6H4.3A8 8 0 0 1 12 4Zm-8 8h4a4 4 0 0 1 3 3.9V20A8 8 0 0 1 4 12Zm9 8v-4.1A4 4 0 0 1 16 12h4a8 8 0 0 1-7 8Z"/>'],['motor','Sewa motor','<path d="M5 18a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm14 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6ZM14 5h3l2 7h-2.2l-1-3.4L13 13H9.5l-2-3H5V8h3.5l1.5 2.3L13.2 7H14Z"/>']];
-const drawST=()=>{$('stabs').innerHTML=ST.map(([v,t,d])=>`<button type="button" data-v="${v}" aria-pressed="${$('f-type').value===v}"><i><svg viewBox="0 0 24 24" fill="currentColor">${d}</svg></i>${t}</button>`).join('')};
+const drawST=()=>{$('stabs').innerHTML=ST.map(([v,t,d])=>`<button type="button" data-v="${v}" aria-pressed="${$('f-type').value===v}"><i>${ico({paket:"map",lepas:"car",driver:"wheel",motor:"scooter"}[v])}</i>${t}</button>`).join('')};
 $('stabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('f-type').value=b.dataset.v;drawST()}});
 drawST();
 $('finder').addEventListener('submit',e=>{e.preventDefault();const f=$('f-type').value;if(f!=='paket'){setSvc(f);if($('f-date').value)$('c-t').value=$('f-date').value;calc()}location.hash=f==='paket'?'paket':'sewa';});
