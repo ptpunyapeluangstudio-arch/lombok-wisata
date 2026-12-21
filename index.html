@@ -129,16 +129,17 @@ input,select,textarea{font:16px "Plus Jakarta Sans",sans-serif;min-height:48px;p
 .deal .btn{margin-top:8px;min-height:44px}
 
 /* fleet */
-.fleet{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:20px}
+.fleet{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px}
 .car{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(14,27,61,.06)}
 .car .pic{position:relative;aspect-ratio:16/10}
 .car .pic>svg{position:absolute;inset:0;width:100%;height:100%}
-.car .pic{background:#eef3fb}
+.car .pic{background:#fff;border-bottom:1px solid var(--line)}
+.car .pic img.photo{object-fit:contain}
 .car .badge{top:12px;left:12px}
 .car .in{padding:16px 18px 18px;display:grid;gap:8px;flex:1}
-.spec{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px;color:var(--mute)}
-.spec span+span::before{content:"|";margin-right:12px;opacity:.5}
-.car .pr{font-size:24px;font-weight:800;color:var(--blue)}.car .pr small{font-size:14px;font-weight:500;color:var(--mute)}
+.spec{display:flex;flex-wrap:wrap;align-items:flex-start;align-content:flex-start;gap:6px;font-size:13px;color:var(--mute)}
+.spec span{background:var(--soft);border-radius:999px;padding:2px 10px}
+.car .pr{font-size:22px;white-space:nowrap;font-weight:800;color:var(--blue)}.car .pr small{font-size:14px;font-weight:500;color:var(--mute)}
 .car .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
 .car .heart{position:static;background:transparent;border:1.5px solid var(--line)}
 .car .heart[aria-pressed=false] svg{stroke:var(--ink)}
@@ -431,15 +432,15 @@ const SV={
   motor:{t:'Sewa motor',s:'Motor',info:'Syarat: KTP dan SIM C yang berlaku.'}
 };
 const V=[
-  {g:'mobil',n:'Toyota Avanza',x:['7 kursi','MPV'],p:450000,d:900000,k:'mpv',col:'#c9ced3',tag:'Favorit'},
-  {g:'mobil',n:'Toyota Innova',x:['7 kursi','MPV premium'],p:700000,d:1200000,k:'mpv',col:'#2d3640',tag:'Premium'},
-  {g:'mobil',n:'Toyota Calya',x:['7 kursi','MPV'],p:400000,k:'mpv',col:'#b5262d'},
-  {g:'mobil',n:'Honda Brio',x:['5 kursi','Hatchback'],p:400000,k:'hatch',col:'#f4f4ef'},
-  {g:'motor',n:'Honda Beat',x:['Matic','Irit'],p:150000,k:'scoot',col:'#e8483b',tag:'Favorit'},
-  {g:'motor',n:'Honda Vario',x:['Matic'],p:150000,k:'scoot',col:'#20252b'},
-  {g:'motor',n:'Yamaha NMAX',x:['Matic','Nyaman jarak jauh'],p:180000,k:'maxi',col:'#2f4f78'},
-  {g:'motor',n:'Honda PCX',x:['Matic','Nyaman jarak jauh'],p:180000,k:'maxi',col:'#eceff1'},
-  {g:'motor',n:'Honda ADV',x:['Matic adventure','Kuat di tanjakan'],p:200000,k:'maxi',col:'#6b6f45'},
+  {g:'mobil',n:'Toyota Avanza',img:'avanza.jpg',x:['7 kursi','MPV'],p:450000,d:900000,k:'mpv',col:'#c9ced3',tag:'Favorit'},
+  {g:'mobil',n:'Toyota Innova',img:'innova.jpg',x:['7 kursi','MPV premium'],p:700000,d:1200000,k:'mpv',col:'#2d3640',tag:'Premium'},
+  {g:'mobil',n:'Toyota Calya',img:'calya.jpg',x:['7 kursi','MPV'],p:400000,k:'mpv',col:'#b5262d'},
+  {g:'mobil',n:'Honda Brio',img:'brio.jpg',x:['5 kursi','Hatchback'],p:400000,k:'hatch',col:'#f4f4ef'},
+  {g:'motor',n:'Honda Beat',img:'beat.jpg',x:['Matic','Irit'],p:150000,k:'scoot',col:'#e8483b',tag:'Favorit'},
+  {g:'motor',n:'Honda Vario',img:'vario.jpg',x:['Matic'],p:150000,k:'scoot',col:'#20252b'},
+  {g:'motor',n:'Yamaha NMAX',img:'nmax.jpg',x:['Matic','Nyaman jarak jauh'],p:180000,k:'maxi',col:'#2f4f78'},
+  {g:'motor',n:'Honda PCX',img:'pcx.jpg',x:['Matic','Nyaman jarak jauh'],p:180000,k:'maxi',col:'#eceff1'},
+  {g:'motor',n:'Honda ADV',img:'adv.jpg',x:['Adventure','Kuat di tanjakan'],p:200000,k:'maxi',col:'#6b6f45'},
 ];
 const list=s=>V.filter(v=>s==='motor'?v.g==='motor':v.g==='mobil'&&(s!=='driver'||v.d));
 const price=(v,s)=>s==='driver'?v.d:v.p;
@@ -492,7 +493,7 @@ const calc=()=>{
 };
 const drawRent=()=>{
   $('rtabs').innerHTML=Object.keys(SV).map(k=>`<button type="button" aria-pressed="${k===svc}" data-s="${k}">${SV[k].s}</button>`).join('');
-  $('fleet').innerHTML=list(svc).map(v=>`<article class="car"><div class="pic">${v.img?`<img class="photo" src="img/unit/${v.img}" alt="${v.n}" loading="lazy">`:carCard(v)}${v.tag?`<span class="badge">${v.tag}</span>`:''}</div><div class="in"><h3>${v.n}</h3><div class="spec">${v.x.map(s=>`<span>${s}</span>`).join('')}<span>${svc==='driver'?'Dengan driver':svc==='lepas'?'Lepas kunci':'Helm disediakan'}</span></div><div class="pr">${rp(price(v,svc))} <small>/hari</small></div><div class="row"><button type="button" class="btn dark arr" data-pick="${V.indexOf(v)}">Pilih</button><button type="button" class="heart" aria-pressed="false" aria-label="Simpan ${v.n}">${heart}</button></div></div></article>`).join('');
+  $('fleet').innerHTML=list(svc).map(v=>`<article class="car"><div class="pic">${v.img?`<img class="photo" src="img/unit/${v.img}" alt="${v.n}" loading="lazy">`:carCard(v)}${v.tag?`<span class="badge">${v.tag}</span>`:''}</div><div class="in"><h3>${v.n}</h3><div class="spec">${v.x.map(s=>`<span>${s}</span>`).join('')}${svc==='motor'?'':`<span>${svc==='driver'?'Dengan driver':'Lepas kunci'}</span>`}</div><div class="pr">${rp(price(v,svc))} <small>/hari</small></div><div class="row"><button type="button" class="btn dark arr" data-pick="${V.indexOf(v)}">Pilih</button><button type="button" class="heart" aria-pressed="false" aria-label="Simpan ${v.n}">${heart}</button></div></div></article>`).join('');
   $('c-s').value=svc;
   const cur=$('c-v').selectedOptions[0]?.textContent;
   $('c-v').innerHTML=list(svc).map(v=>`<option value="${V.indexOf(v)}">${v.n}</option>`).join('');
