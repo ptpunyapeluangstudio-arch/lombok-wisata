@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lombok Wisata</title>
+<meta name="claude:search" content="Contoh website tour travel Lombok Wisata: paket wisata Lombok dan sekitarnya, sewa mobil lepas kunci, sewa mobil dengan driver dan sewa motor. Pengunjung melihat paket, memilih kendaraan, menghitung biaya sewa dan memesan lewat WhatsApp. Tampilan gelap bernuansa senja dengan aksen emas, foto Gili, Tanjung Aan, Bukit Merese dan Gunung Rinjani. Landing page biro perjalanan dan rental kendaraan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Kaushan+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a1226);--soft:light-dark(#f3f7fe,#0f1a33);--ink:light-dark(#0e1b3d,#eef2fb);--mute:light-dark(#56627d,#a3b0cc);
+--card:light-dark(#ffffff,#111d3a);--line:light-dark(#e3e9f5,#22304f);
+--blue:#1463f3;--blue2:#0b4fd1;--deep:#0a3aa8;--orange:#ff7a1a;--tint:light-dark(#eaf1ff,#14244a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800}
+h1{font-size:clamp(38px,5.6vw,66px);letter-spacing:-.015em}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:18px;line-height:1.3;font-weight:700}
+a{color:inherit}svg{max-width:100%}
+img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.band{padding-block:clamp(48px,6vw,90px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.kick{color:var(--blue);font-weight:700;font-size:15px;margin:0 0 8px}
+.lead{font-size:17px;color:var(--mute);max-width:60ch;margin:12px 0 0}
+.note{font-size:13px;color:var(--mute)}
+.script{font-family:"Kaushan Script",cursive;font-weight:400}
+h1 .script{color:var(--orange);font-size:1.08em;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;border:0;background:var(--blue);color:#fff;font:700 15px "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;box-shadow:0 8px 20px rgba(20,99,243,.25)}
+.btn:hover{background:var(--blue2)}
+.btn.ghost{background:#fff;color:#0e1b3d;box-shadow:0 6px 18px rgba(14,27,61,.12)}
+.btn.white{background:#fff;color:#0e1b3d;box-shadow:none}.btn.white:hover{background:#eaf1ff}
+.btn.orange{background:var(--orange);box-shadow:0 8px 20px rgba(255,122,26,.3)}
+.arr::after{content:"→";font-weight:700}
+header .btn{gap:0}header .btn::after{margin-left:10px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.center{text-align:center}.center .lead{margin-inline:auto}
+
+/* top bar + header */
+.topbar{background:var(--blue);color:#fff;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 30px;padding:8px 16px;font-size:14px;font-weight:600}
+.topbar span{display:inline-flex;align-items:center;gap:8px}.topbar svg{width:16px;height:16px}
+@media(max-width:700px){.topbar span:nth-child(n+3){display:none}}
+header{position:sticky;top:0;z-index:20;background:var(--bg);box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;gap:22px;min-height:76px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1;white-space:nowrap;flex:none}
+.logo b{font:800 22px "Plus Jakarta Sans";display:block;color:var(--ink)}.logo small{font-size:12px;color:var(--mute);font-weight:500}
+nav{display:flex;gap:22px;white-space:nowrap;margin-inline-start:auto;font-weight:600;font-size:15px}
+nav a{text-decoration:none;padding:24px 0;border-bottom:3px solid transparent}nav a:hover{color:var(--blue);border-color:var(--blue)}
+.phone{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:12px;background:var(--tint);color:var(--blue);font-weight:700;font-size:14px;text-decoration:none}
+@media(max-width:1380px){.phone{display:none}}
+@media(max-width:980px){nav{display:none}header .btn{margin-inline-start:auto}}
+@media(max-width:480px){.logo small{display:none}header .btn{padding:0 16px}.hs{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;min-height:min(86vh,780px);display:flex;align-items:center;padding:56px max(5vw,16px) 150px}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.85) 38%,rgba(255,255,255,.2) 66%,rgba(255,255,255,0) 80%),linear-gradient(0deg,rgba(255,255,255,.5),rgba(255,255,255,0) 30%)}
+:root[data-theme=dark] .hero .shade{background:linear-gradient(90deg,rgba(10,18,38,.95) 0%,rgba(10,18,38,.82) 40%,rgba(10,18,38,.2) 72%,rgba(10,18,38,0))}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero .shade{background:linear-gradient(90deg,rgba(10,18,38,.95) 0%,rgba(10,18,38,.82) 40%,rgba(10,18,38,.2) 72%,rgba(10,18,38,0))}}
+.hero .in{position:relative;width:100%;max-width:1240px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .tagline{display:inline-flex;align-items:center;gap:10px;color:var(--blue);font-weight:700;font-size:15px;margin-bottom:16px;background:var(--tint);padding:6px 14px;border-radius:999px}
+.hero p.lead{color:var(--ink);opacity:.85;font-size:18px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.stack3{position:relative;height:420px}
+.ph{position:absolute;border-radius:22px;overflow:hidden;border:5px solid #fff;box-shadow:0 24px 50px rgba(14,27,61,.3);width:40%;aspect-ratio:3/4.3;color:#fff}
+.ph svg,.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ph span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(5,15,40,.75));font-weight:700;font-size:15px}
+.ph:nth-child(1){left:0;top:50px;transform:rotate(-6deg)}.ph:nth-child(1) span{padding-right:34%}.ph:nth-child(3) span{text-align:right;padding-left:34%}
+.ph:nth-child(2){left:28%;top:0;width:44%;z-index:2}
+.ph:nth-child(3){right:0;top:58px;transform:rotate(6deg)}
+@media(max-width:900px){.hero .in{grid-template-columns:1fr}.stack3{height:330px;max-width:460px;width:100%;margin-inline:auto}.hero{padding-bottom:190px}.hero .shade{background:linear-gradient(180deg,rgba(255,255,255,.94) 0%,rgba(255,255,255,.8) 50%,rgba(255,255,255,.3))}}
+
+/* search */
+.search{position:relative;z-index:5;margin:-110px auto 0;max-width:1140px;width:calc(100% - 32px);background:var(--card);border-radius:24px;box-shadow:0 24px 60px rgba(14,27,61,.16);padding:10px 20px 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:14px;align-items:end}
+.stabs{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 18px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.stabs button{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 4px;border:0;border-bottom:3px solid transparent;background:none;color:var(--ink);font:600 15px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.stabs button i{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;font-style:normal}
+.stabs button i svg{width:20px;height:20px}
+.stabs button[aria-pressed=true]{color:var(--blue);border-color:var(--blue)}
+.stabs button:nth-child(1) i{background:#e7efff;color:#1463f3}.stabs button:nth-child(2) i{background:#e6f8ee;color:#16a34a}.stabs button:nth-child(3) i{background:#fff0e6;color:#ff7a1a}.stabs button:nth-child(4) i{background:#f2ebff;color:#7c3aed}
+.search label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mute)}
+.search label span{display:flex;align-items:center;gap:8px}.search label svg{width:16px;height:16px;color:var(--blue)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+input,select,textarea{font:16px "Plus Jakarta Sans",sans-serif;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+@media(max-width:900px){.search{grid-template-columns:repeat(2,minmax(0,1fr))}.search .btn{grid-column:1/-1}}
+@media(max-width:480px){.search{grid-template-columns:1fr}.stabs{gap:0 12px}.stabs button{font-size:14px}}
+
+/* trust tiles */
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:calc(1240px + 10vw);margin:36px auto 0;padding-inline:max(5vw,16px)}
+.trust div{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.trust svg{flex:none;width:48px;height:48px;padding:12px;border-radius:14px;color:#fff}
+.trust div:nth-child(1) svg{background:#f59e0b}.trust div:nth-child(2) svg{background:#16a34a}.trust div:nth-child(3) svg{background:#1463f3}.trust div:nth-child(4) svg{background:#7c3aed}
+.trust b{display:block;font-size:15px}.trust span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.trust{grid-template-columns:1fr}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.svc{grid-template-columns:1fr}}
+.sv{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.sv:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(20,99,243,.14);border-color:var(--blue)}
+.sv i{display:grid;place-items:center;width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,#2f7bff,#0a3aa8)}
+.sv:nth-child(2) i{background:linear-gradient(135deg,#ff9a3c,#f05a0a)}.sv:nth-child(3) i{background:linear-gradient(135deg,#22c55e,#15803d)}.sv:nth-child(4) i{background:linear-gradient(135deg,#a855f7,#6d28d9)}
+.sv i svg{width:42px;height:42px}
+.sv p{margin:0;color:var(--mute);font-size:15px}
+.sv .from{margin-top:auto;padding-top:8px;font-size:14px;color:var(--mute)}.sv .from b{font-size:19px;color:var(--blue)}
+
+/* deals */
+.deals-band{background:var(--soft)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.nav2{display:flex;gap:10px}
+.nav2 button{width:46px;height:46px;border-radius:50%;border:0;background:var(--card);color:var(--blue);font-size:18px;cursor:pointer;box-shadow:0 6px 16px rgba(14,27,61,.12)}
+.deals{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 54px)/4);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+@media(max-width:1000px){.deals{grid-auto-columns:calc((100% - 18px)/2)}}@media(max-width:560px){.deals{grid-auto-columns:85%}}
+.deal{scroll-snap-align:start;position:relative;border-radius:20px;overflow:hidden;color:#fff;aspect-ratio:3/4.2;display:flex;flex-direction:column;justify-content:flex-end}
+.deal>svg{position:absolute;inset:0;width:100%;height:100%}
+.deal .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,20,60,0) 35%,rgba(5,20,60,.9) 100%)}
+.deal .in{position:relative;padding:18px;display:grid;gap:6px}
+.badge{position:absolute;top:14px;left:14px;z-index:1;background:var(--orange);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:8px}
+.deal:nth-child(4n+2) .badge,.car:nth-child(2) .badge{background:#16a34a}.deal:nth-child(4n+3) .badge{background:#7c3aed}.deal:nth-child(4n) .badge{background:#1463f3}
+.heart{position:absolute;top:10px;right:10px;z-index:1;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:#e11d48;display:grid;place-items:center;cursor:pointer}
+.heart svg{width:20px;height:20px}.heart[aria-pressed=false] svg{fill:none;stroke:#0e1b3d}
+.deal h3{font-size:20px}
+.deal .meta{font-size:14px;color:#dbe6ff}
+.deal .pr{font-size:14px;color:#dbe6ff}.deal .pr b{font-size:22px;color:#ffd166}
+.deal .btn{margin-top:8px;min-height:44px}
+
+/* fleet */
+.fleet{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:20px}
+.car{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(14,27,61,.06)}
+.car .pic{position:relative;aspect-ratio:16/10}
+.car .pic>svg{position:absolute;inset:0;width:100%;height:100%}
+.car .badge{top:12px;left:12px}
+.car .in{padding:16px 18px 18px;display:grid;gap:8px;flex:1}
+.spec{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px;color:var(--mute)}
+.spec span+span::before{content:"|";margin-right:12px;opacity:.5}
+.car .pr{font-size:24px;font-weight:800;color:var(--blue)}.car .pr small{font-size:14px;font-weight:500;color:var(--mute)}
+.car .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+.car .heart{position:static;background:transparent;border:1.5px solid var(--line)}
+.car .heart[aria-pressed=false] svg{stroke:var(--ink)}
+.calc{margin-top:28px;background:linear-gradient(120deg,#1463f3,#0a3aa8);color:#fff;border-radius:22px;padding:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.3fr);gap:14px;align-items:end;box-shadow:0 20px 40px rgba(20,99,243,.25)}
+.calc label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.calc input,.calc select{background:#fff;color:#0e1b3d;border-color:transparent}
+.calc .tot{display:grid;gap:4px}.calc .tot b{font-size:30px;color:#ffd166;line-height:1.1}
+.calc .tot small{font-size:13px;color:#d6e3ff}
+.calc .opts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.2);padding-top:14px}
+.calc .btn{background:var(--orange);box-shadow:none}.calc .btn:hover{background:#f05a0a}
+.check{display:flex;align-items:center;gap:10px;font-weight:600;min-height:44px}
+.check input{width:22px;min-height:22px;height:22px;accent-color:var(--orange)}
+.calc p{margin:0;font-size:14px;color:#d6e3ff;flex:1 1 220px}
+@media(max-width:1000px){.calc{grid-template-columns:repeat(2,minmax(0,1fr))}.calc .tot{grid-column:1/-1}}
+@media(max-width:480px){.calc{grid-template-columns:1fr}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--soft)}
+.about .art{position:relative;min-height:460px;overflow:hidden;border-radius:0 28px 28px 0}
+.about .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,20,60,.55),rgba(5,20,60,0) 55%)}
+.about .art .script{position:absolute;z-index:1;left:8%;top:12%;font-size:clamp(28px,3.2vw,40px);line-height:1.2;color:#fff;transform:rotate(-7deg);text-shadow:0 2px 14px rgba(0,0,0,.4)}
+.about .art .script::after{content:"";display:block;width:60%;height:3px;margin-top:10px;background:var(--orange);border-radius:3px}
+.about .txt{padding:clamp(36px,5vw,72px) max(5vw,16px);align-self:center}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:16px 26px;margin:26px 0 30px;padding:0;list-style:none}
+.feat li{display:flex;gap:12px;align-items:center;font-weight:600;font-size:15px}
+.feat svg{flex:none;width:38px;height:38px;padding:9px;border-radius:12px;background:var(--tint);color:var(--blue)}
+@media(max-width:860px){.about{grid-template-columns:1fr}.about .art{border-radius:0;min-height:340px}}
+@media(max-width:480px){.feat{grid-template-columns:1fr}}
+
+/* destinations */
+.mosaic{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;grid-template-rows:repeat(2,minmax(220px,auto));gap:16px}
+.ds{position:relative;border-radius:20px;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;min-height:220px}
+.ds>svg{position:absolute;inset:0;width:100%;height:100%}
+.ds::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(5,20,60,0) 40%,rgba(5,20,60,.85))}
+.ds>*:not(svg):not(img){position:relative;z-index:2}
+.ds b{font-size:20px;line-height:1.15}.ds span{font-size:14px;color:#e1e9ff}
+.ds.big{grid-row:span 2;text-align:center;padding:24px;align-items:center}
+.ds.big b{font-size:28px}.ds.big p{font-size:15px;color:#e8eeff;margin:10px 0 16px;max-width:34ch}
+@media(max-width:1000px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}.ds.big{grid-column:1/-1;grid-row:auto;min-height:360px}}
+
+/* how-to */
+.howto{position:relative;color:#fff;overflow:hidden}
+.howto::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(20,99,243,.88),rgba(10,58,168,.78))}
+.howto .wrap{position:relative;z-index:1}
+.glass{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.glass div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:20px;padding:22px}
+.glass i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#fff;color:var(--blue);font:800 18px "Plus Jakarta Sans";font-style:normal;margin-bottom:14px}
+.glass p{margin:8px 0 0;color:#e6eeff;font-size:15px}
+@media(max-width:900px){.glass{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.glass{grid-template-columns:1fr}}
+
+/* faq + form */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--blue);flex:none}details[open] summary::after{content:"–"}
+details p{margin:0 0 14px;color:var(--mute)}
+form.book{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;gap:14px;box-shadow:0 16px 40px rgba(14,27,61,.08)}
+form.book label{display:grid;gap:6px;font-size:14px;font-weight:700}
+form.book .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:480px){form.book .row{grid-template-columns:1fr}}
+.msg{font-size:14px;background:var(--soft);border-radius:12px;padding:12px;white-space:pre-wrap;display:none}
+
+/* cta */
+.cta-wrap{padding:0 max(5vw,16px) clamp(48px,6vw,90px)}
+.cta-band{position:relative;max-width:1240px;margin-inline:auto;border-radius:28px;background:linear-gradient(120deg,#1463f3,#0a3aa8 65%,#062a7a);color:#fff;overflow:hidden;padding:clamp(30px,4vw,56px)}
+.cta-band>svg.bg{position:absolute;inset:0;width:100%;height:100%;opacity:.25}
+.cta-band .in{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:center}
+.cta-band .kick{color:#ffd166}
+.cta-band .lead{color:#dbe6ff}
+.contacts{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:22px;align-items:center}
+.contacts span{display:inline-flex;align-items:center;gap:10px;font-size:15px}
+.contacts svg{width:38px;height:38px;padding:9px;border-radius:50%;background:rgba(255,255,255,.15)}
+.cta-band .btn{background:var(--orange);box-shadow:none}
+.cta-car{width:100%;max-width:460px;justify-self:end}
+@media(max-width:860px){.cta-band .in{grid-template-columns:1fr}.cta-car{justify-self:center;max-width:340px}}
+
+footer{background:var(--soft);color:var(--mute);padding-bottom:0}
+footer .wrap{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:30px}
+footer h4{margin:0 0 12px;color:var(--ink);font-size:16px}
+footer p,footer li{font-size:15px;margin:0 0 8px}footer ul{list-style:none;padding:0;margin:0}
+footer a{text-decoration:none}footer a:hover{color:var(--blue)}
+.soc{display:flex;gap:10px;margin-top:16px}.soc span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);font-size:13px;font-weight:700;color:#fff}
+.copy{margin:40px calc(-1 * max(5vw,16px)) 0;max-width:none;background:var(--deep);color:#dbe6ff;padding:16px max(5vw,16px);font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:860px){footer .wrap{grid-template-columns:1fr 1fr}}@media(max-width:480px){footer .wrap{grid-template-columns:1fr}}
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sv{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5Z"/></svg>Antar-jemput bandara</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8l10 10-8 8L3 11Zm4 2.5A1.5 1.5 0 1 0 7 8.5 1.5 1.5 0 0 0 7 5.5Z"/></svg>Harga transparan</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h13v3h1a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm13 7a1.5 1.5 0 1 0 3 0 1.5 1.5 0 0 0-3 0Z"/></svg>Bayar DP 30%</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2Z"/></svg>Admin 07.00–21.00 WITA</span></div>
+<header id="hdr"><div class="wrap">
+  <a class="logo" href="#top"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#1463f3"/><path d="M6 26 L15 13 L20 19 L24 15 L34 26Z" fill="#fff"/><path d="M5 29 q7.5 -3.5 15 0 t15 0" stroke="#ff7a1a" stroke-width="2.6" fill="none"/></svg><span><b>Lombok Wisata</b><small>Tour &amp; rental terpercaya</small></span></a>
+  <nav aria-label="Menu utama"><a href="#top">Beranda</a><a href="#layanan">Layanan</a><a href="#paket">Paket wisata</a><a href="#sewa">Sewa kendaraan</a><a href="#destinasi">Destinasi</a><a href="#kontak">Kontak</a></nav>
+  <a class="phone" href="#kontak"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg>0812-555-0100</a>
+  <a class="btn arr" href="#pesan">Pesan<span class="hs">&nbsp;sekarang</span></a>
+</div></header>
+
+<section class="hero" id="top">
+  <img class="photo" src="img/tanjung-aan.jpg" alt="" fetchpriority="high">
+  <div class="shade"></div>
+  <div class="in">
+    <div>
+      <div class="tagline">Tour &amp; rental terpercaya di Lombok</div>
+      <h1>Jelajahi Lombok,<br>ciptakan <span class="script">kenangan</span></h1>
+      <p class="lead">Paket wisata Lombok dan sekitarnya, sewa mobil lepas kunci, sewa mobil + driver, dan sewa motor. Dijemput di bandara, tinggal menikmati liburan.</p>
+      <div class="cta"><a class="btn arr" href="#paket">Lihat paket wisata</a><a class="btn ghost" href="#sewa">Sewa kendaraan</a></div>
+    </div>
+    <div class="stack3" id="stack3"></div>
+  </div>
+</section>
+
+<form class="search" id="finder" aria-label="Cari cepat">
+  <div class="stabs" id="stabs" role="group" aria-label="Jenis layanan"></div>
+  <label class="vh">Saya butuh<select id="f-type"><option value="paket">Paket wisata</option><option value="lepas">Sewa mobil lepas kunci</option><option value="driver">Sewa mobil + driver</option><option value="motor">Sewa motor</option></select></label>
+  <label><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2Zm-2 8h14v10H5Z"/></svg>Tanggal mulai</span><input id="f-date" type="date"></label>
+  <label><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.5 2-1 1.7L11 13V6h2Z"/></svg>Lama</span><select id="f-dur"><option>1 hari</option><option>2 hari</option><option selected>3 hari</option><option>4 hari</option><option>5+ hari</option></select></label>
+  <label><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM1 20c0-3.3 3.6-6 8-6s8 2.7 8 6v1H1Zm17 1v-1c0-1.8-.7-3.4-1.9-4.6C20.2 15.6 23 17.5 23 20v1Z"/></svg>Jumlah orang</span><input id="f-pax" type="number" min="1" value="2"></label>
+  <button class="btn orange" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0 0 10 2Zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12Z"/></svg>Cari sekarang</button>
+</form>
+
+<div class="trust" id="trust"></div>
+
+<section class="band" id="layanan"><div class="wrap">
+  <div class="head"><div><p class="kick">Layanan kami</p><h2>Semua kebutuhan liburan di Lombok</h2></div></div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band deals-band" id="paket"><div class="wrap">
+  <div class="head">
+    <div><p class="kick">Paket populer</p><h2>Paket wisata Lombok &amp; sekitarnya</h2><p class="lead">Harga per orang, sudah termasuk transport, driver lokal dan tiket masuk.</p></div>
+    <div class="nav2"><button type="button" id="dprev" aria-label="Sebelumnya">←</button><button type="button" id="dnext" aria-label="Berikutnya">→</button></div>
+  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="Filter paket" style="margin-bottom:22px"></div>
+  <div class="deals" id="deals" tabindex="0" aria-label="Daftar paket"></div>
+  <p class="note" style="margin-top:16px">Nama paket, harga dan rute paket wisata masih contoh untuk demo. Harga sewa mobil dan motor sudah sesuai daftar harga.</p>
+</div></section>
+
+<section class="band" id="sewa"><div class="wrap">
+  <div class="head">
+    <div><p class="kick">Armada kami</p><h2>Sewa mobil &amp; motor di Lombok</h2><p class="lead">Lepas kunci, dengan driver, atau motor. Kendaraan diantar ke bandara, hotel atau pelabuhan.</p></div>
+    <div class="tabs" id="rtabs" role="group" aria-label="Jenis sewa"></div>
+  </div>
+  <div class="fleet" id="fleet"></div>
+  <form class="calc" id="calc" aria-label="Hitung biaya sewa">
+    <label>Layanan<select id="c-s"><option value="lepas">Sewa mobil lepas kunci</option><option value="driver">Sewa mobil + driver</option><option value="motor">Sewa motor</option></select></label>
+    <label>Kendaraan<select id="c-v"></select></label>
+    <label>Lama sewa (hari)<input id="c-d" type="number" min="1" max="30" value="3"></label>
+    <label>Tanggal ambil<input id="c-t" type="date"></label>
+    <div class="tot"><small>Estimasi total</small><b id="c-total">Rp 0</b><small id="c-break"></small></div>
+    <div class="opts">
+      <label class="check"><input id="c-air" type="checkbox" checked> Antar-jemput di bandara (+Rp 50.000)</label>
+      <p id="c-info"></p>
+      <a class="btn arr" id="c-wa" href="#" target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
+    </div>
+  </form>
+</div></section>
+
+<section class="about">
+  <div class="art"><img class="photo" src="img/perahu-pantai.jpg" alt="" loading="lazy"><div class="script">Lebih dari sekadar liburan,<br>kami jaga perjalanan Anda</div></div>
+  <div class="txt">
+    <p class="kick">Tentang Lombok Wisata</p>
+    <h2>Partner perjalanan Anda di Lombok</h2>
+    <p class="lead">Lombok Wisata melayani paket wisata dan sewa kendaraan di Lombok. Kami siapkan rute, kendaraan dan driver, jadi Anda cukup datang dan menikmati liburan.</p>
+    <ul class="feat" id="feat"></ul>
+    <a class="btn arr" href="#pesan">Konsultasi gratis</a>
+  </div>
+</section>
+
+<section class="band" id="destinasi"><div class="wrap">
+  <div class="center" style="margin-bottom:30px"><p class="kick">Destinasi favorit</p><h2>Tempat terbaik di Lombok</h2><p class="lead">Dari pantai selatan sampai kaki Rinjani, semuanya masuk rute paket kami.</p></div>
+  <div class="mosaic" id="mosaic"></div>
+</div></section>
+
+<section class="band howto">
+  <img class="photo" src="img/pantai-senja.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <div class="center"><p class="kick" style="color:#ffd166">Cara pesan</p><h2>Pesan dalam 4 langkah</h2></div>
+    <div class="glass">
+      <div><i>1</i><h3>Pilih paket atau kendaraan</h3><p>Lihat paket dan armada di atas, atau minta itinerary sendiri.</p></div>
+      <div><i>2</i><h3>Chat via WhatsApp</h3><p>Admin mengonfirmasi jadwal, ketersediaan dan harga final.</p></div>
+      <div><i>3</i><h3>Bayar DP 30%</h3><p>Transfer bank atau QRIS. Bukti booking dikirim lewat chat.</p></div>
+      <div><i>4</i><h3>Dijemput di Lombok</h3><p>Driver atau kendaraan menunggu di bandara atau hotel Anda.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq"><div class="wrap two">
+  <div><p class="kick">FAQ</p><h2>Pertanyaan yang sering ditanya</h2><div id="fq" style="margin-top:20px"></div></div>
+  <form class="book" id="pesan" aria-label="Form pemesanan">
+    <h2 style="font-size:28px">Pesan atau tanya dulu</h2>
+    <p class="note" style="margin:0">Isi form, lalu pesan Anda terbuka di WhatsApp untuk dikirim ke admin.</p>
+    <label>Nama<input id="b-name" required placeholder="Nama lengkap"></label>
+    <div class="row"><label>Tanggal tiba<input id="b-date" type="date"></label><label>Jumlah orang<input id="b-pax" type="number" min="1" value="2"></label></div>
+    <label>Minat<select id="b-int"></select></label>
+    <label>Catatan<textarea id="b-note" rows="3" placeholder="Contoh: menginap di Senggigi, ingin ke Gili hari kedua"></textarea></label>
+    <button class="btn" type="submit">Kirim lewat WhatsApp</button>
+    <div class="msg" id="b-msg" role="status"></div>
+  </form>
+</div></section>
+
+<section class="cta-wrap" id="kontak"><div class="cta-band">
+  <svg class="bg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="cs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b1a24"/><stop offset=".55" stop-color="#132a3d"/><stop offset="1" stop-color="#7a4a3e"/></linearGradient></defs><rect width="1440" height="420" fill="url(#cs)"/><path d="M700 330 C860 250 1000 170 1120 120 q20 -10 36 0 C1250 190 1360 260 1440 290 V420 H700Z" fill="#1a2b3b" opacity=".8"/><path d="M0 360 C300 340 700 350 1440 330 V420 H0Z" fill="#081319"/></svg>
+  <div class="in">
+    <div>
+      <p class="kick">Siap berangkat?</p>
+      <h2>Rencanakan liburan Lombok Anda hari ini</h2>
+      <p class="lead">Ceritakan tanggal dan rencana Anda. Admin kami bantu susun paket atau siapkan kendaraan.</p>
+      <div class="contacts">
+        <a class="btn arr" id="cta-wa" href="#" target="_blank" rel="noopener">Chat WhatsApp</a>
+        <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg>0812-555-0100</span>
+        <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Mataram, Lombok</span>
+      </div>
+    </div>
+    <svg class="cta-car" id="cta-car" viewBox="0 0 270 120" aria-hidden="true"></svg>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><a class="logo" href="#top"><span><b>Lombok Wisata</b><small>Tour &amp; rental terpercaya</small></span></a><p style="margin-top:14px">Paket wisata Lombok dan sewa mobil / motor terpercaya. Melayani wisatawan dari bandara sampai kembali pulang.</p><div class="soc" aria-label="Media sosial"><span>IG</span><span>FB</span><span>TT</span><span>YT</span></div></div>
+  <div><h4>Layanan</h4><ul><li><a href="#paket">Paket wisata Lombok</a></li><li><a href="#sewa" data-svc="lepas">Sewa mobil lepas kunci</a></li><li><a href="#sewa" data-svc="driver">Sewa mobil + driver</a></li><li><a href="#sewa" data-svc="motor">Sewa motor</a></li></ul></div>
+  <div><h4>Destinasi</h4><ul><li>Gili Sekotong</li><li>Tanjung Aan &amp; Bukit Merese</li><li>Gunung Rinjani</li><li>Air Terjun Tiu Kelep</li><li>Desa Sade</li></ul></div>
+  <div><h4>Kontak</h4><ul><li>WhatsApp 0812-555-0100</li><li>Instagram @lombokwisata</li><li>Jl. Contoh No. 10, Mataram, NTB</li><li>Setiap hari 07.00–21.00 WITA</li></ul></div>
+</div>
+<div class="copy"><span>© 2026 Lombok Wisata. Semua hak dilindungi.</span><span>Nomor, alamat dan akun di halaman ini masih contoh untuk demo.</span></div>
+</footer>
+
+<a class="wa" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+const WA='6281255500100';
+const rp=n=>'Rp '+n.toLocaleString('id-ID');
+const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const $=id=>document.getElementById(id);
+let uid=0;
+
+/* ---------- scene illustrations (nanti bisa diganti foto asli) ---------- */
+const PAL={
+  day:{sky:['#9fd6ea','#fbe7c6'],sun:'#fff3c4',sea:['#3cc6c4','#0a6f7c'],land:'#3f8f5a',land2:'#2d7346',sand:'#f1d9a6'},
+  dusk:{sky:['#2a3d66','#f2a65a'],sun:'#ffe2a0',sea:['#3e6e86','#10303f'],land:'#2f4a3a',land2:'#22382c',sand:'#b9926a'},
+  gold:{sky:['#f3b768','#ffe9c2'],sun:'#fff3d0',sea:['#38b7c0','#0b6b7a'],land:'#4f9a5c',land2:'#357a45',sand:'#f2d6a0'},
+  pink:{sky:['#f7b7c0','#ffe6e0'],sun:'#fff1e6',sea:['#46c4c8','#0d7686'],land:'#4f9a5c',land2:'#357a45',sand:'#f6c9c6'},
+  green:{sky:['#a9d8c4','#eaf7ef'],sun:'#fff8d8',sea:['#3cc6c4','#0a6f7c'],land:'#2f7a46',land2:'#1f5d34',sand:'#c9b27e'}
+};
+const palm=(x,y,k,c)=>`<g transform="translate(${x} ${y}) scale(${k})" fill="${c}"><path d="M0 0c4-40-3-80 12-118" stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M12-118c-20-14-50-10-68 8 22-10 44-8 68-4z"/><path d="M12-118c14-22 44-26 62-12-22-4-42 4-60 14z"/><path d="M12-118c26 0 52 18 60 42-18-18-38-32-60-38z"/><path d="M12-118c-22 6-42 28-46 52 14-22 30-40 46-48z"/></g>`;
+const scene=(kind,pal,W=300,H=420)=>{
+  const p=PAL[pal]||PAL.day,i=++uid,h=y=>y*H/420;
+  let m='';
+  const sea=`<rect y="${h(270)}" width="${W}" height="${H}" fill="url(#w${i})"/><g stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"><path d="M30 ${h(300)}h40M170 ${h(318)}h60M90 ${h(340)}h30"/></g>`;
+  const beach=`<path d="M0 ${h(360)}C80 ${h(340)} 200 ${h(352)} ${W} ${h(336)}V${H}H0Z" fill="${p.sand}"/>`;
+  if(kind==='island')m=sea+`<ellipse cx="${W*.55}" cy="${h(272)}" rx="${W*.32}" ry="${h(12)}" fill="${p.sand}"/><path d="M${W*.28} ${h(270)}C${W*.4} ${h(238)} ${W*.7} ${h(236)} ${W*.84} ${h(270)}Z" fill="${p.land}"/>`+palm(W*.6,h(262),H/420,p.land2)+beach;
+  if(kind==='bay')m=sea+`<path d="M0 ${h(250)}C${W*.25} ${h(170)} ${W*.42} ${h(200)} ${W*.5} ${h(282)}L0 ${h(290)}Z" fill="${p.land}"/><path d="M${W*.62} ${h(282)}C${W*.75} ${h(170)} ${W*.92} ${h(190)} ${W} ${h(220)}V${h(290)}Z" fill="${p.land2}"/>`+beach+palm(W*.12,h(380),H/420*.9,p.land2);
+  if(kind==='peak')m=`<path d="M-20 ${h(300)}L${W*.48} ${h(110)}l${W*.05} ${h(14)} ${W*.05}-${h(10)}L${W+20} ${h(300)}Z" fill="#6a7fa6"/><path d="M${W*.48} ${h(110)}l${W*.05} ${h(14)} ${W*.05}-${h(10)} ${W*.08} ${h(50)}c-${W*.08}-${h(18)}-${W*.16}-${h(16)}-${W*.25} 0Z" fill="#fff" opacity=".75"/><path d="M0 ${h(300)}C${W*.3} ${h(250)} ${W*.7} ${h(262)} ${W} ${h(286)}V${H}H0Z" fill="${p.land}"/><path d="M0 ${h(350)}C${W*.4} ${h(320)} ${W*.7} ${h(330)} ${W} ${h(350)}V${H}H0Z" fill="${p.land2}"/>`;
+  if(kind==='fall')m=`<path d="M0 ${h(60)}H${W*.38}V${H}H0Z" fill="${p.land2}"/><path d="M${W*.62} ${h(60)}H${W}V${H}H${W*.62}Z" fill="${p.land2}"/><path d="M${W*.38} ${h(60)}H${W*.62}V${H}H${W*.38}Z" fill="#5d6d66"/><path d="M${W*.42} ${h(60)}h${W*.16}v${h(300)}h-${W*.16}Z" fill="#eafcff"/><path d="M${W*.42} ${h(60)}h${W*.04}v${h(300)}h-${W*.04}Z" fill="#bfeaf2"/><ellipse cx="${W/2}" cy="${h(370)}" rx="${W*.4}" ry="${h(26)}" fill="#7fd0d6"/><path d="M0 ${h(380)}C${W*.2} ${h(360)} ${W*.3} ${h(400)} ${W*.12} ${H}H0Z" fill="${p.land}"/><path d="M${W} ${h(370)}C${W*.8} ${h(360)} ${W*.72} ${h(400)} ${W*.86} ${H}H${W}Z" fill="${p.land}"/>`;
+  if(kind==='hut')m=`<path d="M0 ${h(320)}C${W*.3} ${h(296)} ${W*.7} ${h(300)} ${W} ${h(316)}V${H}H0Z" fill="#b8954f"/><path d="M${W*.3} ${h(318)}V${h(250)}H${W*.7}V${h(318)}Z" fill="#8a5a34"/><path d="M${W*.2} ${h(258)}L${W/2} ${h(150)}L${W*.8} ${h(258)}Z" fill="#c9a55a"/><path d="M${W/2} ${h(150)}L${W*.8} ${h(258)}H${W/2}Z" fill="#000" opacity=".12"/><rect x="${W*.45}" y="${h(272)}" width="${W*.1}" height="${h(46)}" fill="#3e2615"/>`+palm(W*.9,h(340),H/420*.8,p.land2);
+  if(kind==='hill')m=sea+`<path d="M0 ${h(280)}C${W*.2} ${h(150)} ${W*.55} ${h(140)} ${W*.75} ${h(250)}C${W*.85} ${h(230)} ${W*.95} ${h(236)} ${W} ${h(250)}V${h(300)}H0Z" fill="${p.land}"/><path d="M0 ${h(280)}C${W*.2} ${h(150)} ${W*.38} ${h(146)} ${W*.48} ${h(170)}C${W*.3} ${h(190)} ${W*.15} ${h(240)} 0 ${h(300)}Z" fill="#7fc077"/>`+beach;
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p.sky[0]}"/><stop offset="1" stop-color="${p.sky[1]}"/></linearGradient><linearGradient id="w${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p.sea[0]}"/><stop offset="1" stop-color="${p.sea[1]}"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#s${i})"/><circle cx="${W*.78}" cy="${h(90)}" r="${Math.min(W,H)*.09}" fill="${p.sun}"/>${m}</svg>`;
+};
+
+/* vehicles (side view, 270x120) */
+const mpv=c=>`<g><ellipse cx="135" cy="108" rx="118" ry="7" fill="#000" opacity=".2"/><path d="M18 92V72q2-12 18-14l34-5 30-26q8-6 20-6h92q16 0 24 12l14 26q12 4 12 16v17Z" fill="${c}"/><path d="M18 92V82h246v10Z" fill="#000" opacity=".18"/><path d="M106 32h44v24H78Zm50 0h42q10 0 15 8l9 16h-66Z" fill="#1c2d3a"/><path d="M110 35h36v6h-40Z" fill="#fff" opacity=".25"/><path d="M152 32v30" stroke="${c}" stroke-width="5"/><rect x="240" y="64" width="18" height="7" rx="3" fill="#ffd27a"/><rect x="18" y="66" width="12" height="7" rx="3" fill="#e8483b"/><g fill="#141c22"><circle cx="66" cy="94" r="18"/><circle cx="210" cy="94" r="18"/></g><g fill="#c9d3d8"><circle cx="66" cy="94" r="9"/><circle cx="210" cy="94" r="9"/></g></g>`;
+const hatch=c=>`<g><ellipse cx="135" cy="108" rx="104" ry="7" fill="#000" opacity=".2"/><path d="M36 92V72q2-14 16-16l28-4 34-24q8-5 18-5h62q14 0 22 10l18 26q14 4 16 16v17Z" fill="${c}"/><path d="M36 92V82h214v10Z" fill="#000" opacity=".15"/><path d="M120 32h36v24H88Zm42 0h30q8 0 13 7l12 17h-55Z" fill="#1c2d3a"/><rect x="232" y="66" width="16" height="7" rx="3" fill="#ffd27a"/><rect x="36" y="66" width="10" height="7" rx="3" fill="#e8483b"/><g fill="#141c22"><circle cx="82" cy="94" r="18"/><circle cx="202" cy="94" r="18"/></g><g fill="#c9d3d8"><circle cx="82" cy="94" r="9"/><circle cx="202" cy="94" r="9"/></g></g>`;
+const scoot=(c,big)=>`<g><ellipse cx="135" cy="110" rx="92" ry="6" fill="#000" opacity=".2"/><g fill="#141c22"><circle cx="78" cy="92" r="${big?20:17}"/><circle cx="200" cy="92" r="${big?20:17}"/></g><g fill="#c9d3d8"><circle cx="78" cy="92" r="8"/><circle cx="200" cy="92" r="8"/></g><path d="M64 82q6-26 40-28h46l12 22q4 8 12 8h20l-8-40 6-2 14 46-18 6H108q-30 0-44-12Z" fill="${c}"/><path d="M64 82q6-26 40-28h46l2 4h-48q-30 2-38 28Z" fill="#fff" opacity=".18"/><path d="M96 52q4-8 16-8h44q8 0 8 8l-4 4H96Z" fill="#1c2d3a"/><path d="M182 40l-8-14h12" stroke="#1c2d3a" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="188" y="34" width="16" height="8" rx="4" fill="#ffd27a"/>${big?'<path d="M172 34l14-10" stroke="#9fb3bf" stroke-width="5" stroke-linecap="round"/>':''}</g>`;
+const veh=v=>v.k==='mpv'?mpv(v.col):v.k==='hatch'?hatch(v.col):scoot(v.col,v.k==='maxi');
+const carCard=v=>{const i=++uid;return `<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="cg${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe9f1"/><stop offset="1" stop-color="#fbe3bd"/></linearGradient></defs><rect width="320" height="200" fill="url(#cg${i})"/><circle cx="262" cy="46" r="18" fill="#fff3d0"/><path d="M-10 130L80 62l40 28 50-44 70 58 90-28v64H-10Z" fill="#8fb4a8" opacity=".55"/><path d="M0 140C80 124 220 128 320 136V200H0Z" fill="#4f8f62"/><rect y="152" width="320" height="48" fill="#5a6670"/><path d="M0 176h30m24 0h30m24 0h30m24 0h30m24 0h30m24 0h30" stroke="#f3e7b5" stroke-width="3"/><g transform="translate(25 52)">${veh(v)}</g></svg>`};
+
+/* ---------- hero cards ---------- */
+$('stack3').innerHTML=[['perahu-pantai','Senggigi'],['gili-sekotong','Gili Sekotong'],['rinjani','Rinjani']].map(([f,n])=>`<div class="ph"><img src="img/${f}.jpg" alt="${n}"><span>${n}</span></div>`).join('');
+
+/* ---------- icons ---------- */
+const I={
+  tag:'<path d="M3 3h8l10 10-8 8L3 11Zm4 2.5A1.5 1.5 0 1 0 7 8.5 1.5 1.5 0 0 0 7 5.5Z"/>',
+  plane:'<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5Z"/>',
+  wallet:'<path d="M3 6a2 2 0 0 1 2-2h13v3h1a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm13 7a1.5 1.5 0 1 0 3 0 1.5 1.5 0 0 0-3 0Z"/>',
+  map:'<path d="M9 3 3 5v16l6-2 6 2 6-2V3l-6 2Zm0 2.2 6 2v13.6l-6-2Z"/>',
+  key:'<path d="M14 2a6 6 0 0 0-5.7 7.9L2 16.2V22h5.8v-2.6h2.6v-2.6h2.6l1.9-1.9A6 6 0 1 0 14 2Zm2 6a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/>',
+  chat:'<path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2Z"/>',
+  shield:'<path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5Zm-1.2 14L7 12.2l1.4-1.4 2.4 2.4 4.8-4.8 1.4 1.4Z"/>'
+};
+const ico=k=>`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${I[k]}</svg>`;
+$('trust').innerHTML=[['shield','Tim lokal Lombok','Paham rute & waktu terbaik'],['tag','Harga jelas','Tanpa biaya tersembunyi'],['plane','Antar-jemput bandara','Dijemput di bandara Lombok'],['wallet','Bayar DP 30%','Pelunasan di Lombok']].map(([i,b,s])=>`<div>${ico(i)}<p style="margin:0"><b>${b}</b><span>${s}</span></p></div>`).join('');
+
+/* ---------- vehicles data (harga dari klien) ---------- */
+const SV={
+  lepas:{t:'Sewa mobil lepas kunci',s:'Mobil lepas kunci',info:'Syarat: KTP dan SIM A yang berlaku.'},
+  driver:{t:'Sewa mobil + driver',s:'Mobil + driver',info:'Harga per hari sudah termasuk driver.'},
+  motor:{t:'Sewa motor',s:'Motor',info:'Syarat: KTP dan SIM C yang berlaku.'}
+};
+const V=[
+  {g:'mobil',n:'Toyota Avanza',x:['7 kursi','MPV'],p:450000,d:900000,k:'mpv',col:'#c9ced3',tag:'Favorit'},
+  {g:'mobil',n:'Toyota Innova',x:['7 kursi','MPV premium'],p:700000,d:1200000,k:'mpv',col:'#2d3640',tag:'Premium'},
+  {g:'mobil',n:'Toyota Calya',x:['7 kursi','MPV'],p:400000,k:'mpv',col:'#b5262d'},
+  {g:'mobil',n:'Honda Brio',x:['5 kursi','Hatchback'],p:400000,k:'hatch',col:'#f4f4ef'},
+  {g:'motor',n:'Honda Beat',x:['Matic','Irit'],p:150000,k:'scoot',col:'#e8483b',tag:'Favorit'},
+  {g:'motor',n:'Honda Vario',x:['Matic'],p:150000,k:'scoot',col:'#20252b'},
+  {g:'motor',n:'Yamaha NMAX',x:['Matic','Nyaman jarak jauh'],p:180000,k:'maxi',col:'#2f4f78'},
+  {g:'motor',n:'Honda PCX',x:['Matic','Nyaman jarak jauh'],p:180000,k:'maxi',col:'#eceff1'},
+  {g:'motor',n:'Honda ADV',x:['Matic adventure','Kuat di tanjakan'],p:200000,k:'maxi',col:'#6b6f45'},
+];
+const list=s=>V.filter(v=>s==='motor'?v.g==='motor':v.g==='mobil'&&(s!=='driver'||v.d));
+const price=(v,s)=>s==='driver'?v.d:v.p;
+const min=s=>Math.min(...list(s).map(v=>price(v,s)));
+const heart='<svg viewBox="0 0 24 24" fill="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21Z"/></svg>';
+
+/* ---------- packages (contoh) ---------- */
+const P=[
+  {c:'Gili',k:'island',pl:'gold',img:'perahu-pantai',t:'Snorkeling 3 Gili',d:'1 hari',p:450000,tag:'Terlaris',inc:'Kapal, alat snorkel, makan siang'},
+  {c:'Lombok',k:'hill',pl:'gold',img:'tanjung-aan',t:'Lombok Selatan & Mandalika',d:'1 hari',p:375000,inc:'Desa Sade, Kuta, Tanjung Aan, Merese'},
+  {c:'Lombok',k:'fall',pl:'green',t:'Air Terjun & Tetebatu',d:'1 hari',p:400000,inc:'Benang Kelambu, sawah Tetebatu'},
+  {c:'Paket menginap',k:'island',pl:'dusk',img:'gili-sekotong',t:'Lombok Explore 3H2M',d:'3 hari 2 malam',p:1850000,tag:'Rekomendasi',inc:'Hotel, mobil + driver, tour Gili'},
+  {c:'Paket menginap',k:'bay',pl:'pink',img:'bukit-sunset',t:'Honeymoon Lombok 4H3M',d:'4 hari 3 malam',p:4900000,inc:'Resor Gili & Senggigi, dinner'},
+  {c:'Rinjani',k:'peak',pl:'dusk',img:'rinjani',t:'Trekking Rinjani via Sembalun',d:'3 hari 2 malam',p:2400000,inc:'Guide, porter, tenda, makan'},
+];
+
+/* ---------- services ---------- */
+const svIcon=v=>`<svg viewBox="40 20 210 100">${veh(v)}</svg>`;
+$('svc').innerHTML=[
+  ['#paket','',`<svg viewBox="0 0 40 40"><path d="M4 30c8-4 24-4 32 0" stroke="#fff" stroke-width="3" fill="none"/><path d="M8 27l10-14 5 6 3-3 7 11Z" fill="#fff"/><circle cx="30" cy="10" r="4" fill="#f4b740"/></svg>`,'Paket wisata Lombok','Tour harian dan paket menginap ke Gili, Lombok Selatan, air terjun dan Rinjani.',`mulai <b>${rp(Math.min(...P.map(p=>p.p)))}</b> /orang`],
+  ['#sewa','lepas',svIcon({k:'mpv',col:'#ffffff'}),'Sewa mobil lepas kunci','Setir sendiri, bebas atur rute. Mobil diantar ke bandara atau hotel.',`mulai <b>${rp(min('lepas'))}</b> /hari`],
+  ['#sewa','driver',`<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="20" cy="20" r="4" fill="#f4b740"/><path d="M5 18c8-3 22-3 30 0M20 24v11" stroke="#fff" stroke-width="3.5" fill="none"/></svg>`,'Sewa mobil + driver','Driver lokal yang paham rute wisata. Harga sudah termasuk driver.',`mulai <b>${rp(min('driver'))}</b> /hari`],
+  ['#sewa','motor',svIcon({k:'scoot',col:'#f4b740'}),'Sewa motor','Matic untuk keliling Senggigi, Kuta atau Mataram.',`mulai <b>${rp(min('motor'))}</b> /hari`],
+].map(([h,s,i,t,d,f])=>`<a class="sv" href="${h}"${s?` data-svc="${s}"`:''}><i>${i}</i><h3>${t}</h3><p>${d}</p><div class="from">${f}</div></a>`).join('');
+
+/* ---------- package slider ---------- */
+const cats=['Semua',...new Set(P.map(x=>x.c))];
+let cat='Semua';
+const drawPk=()=>{
+  $('tabs').innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('');
+  $('deals').innerHTML=P.filter(x=>cat==='Semua'||x.c===cat).map(x=>`<article class="deal">${x.img?`<img class="photo" src="img/${x.img}.jpg" alt="" loading="lazy">`:scene(x.k,x.pl)}<div class="ov"></div>${x.tag?`<span class="badge">${x.tag}</span>`:''}<button type="button" class="heart" aria-pressed="false" aria-label="Simpan ${x.t}">${heart}</button><div class="in"><h3>${x.t}</h3><div class="meta">${x.d} · ${x.inc}</div><div class="pr">Mulai <b>${rp(x.p)}</b> /orang</div><a class="btn white" href="${waLink('Halo Lombok Wisata, saya mau tanya paket '+x.t+' ('+x.d+').')}" target="_blank" rel="noopener">Pesan paket ini</a></div></article>`).join('');
+  $('deals').scrollTo({left:0});
+};
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;drawPk()}});
+const slide=dir=>{const d=$('deals'),c=d.firstElementChild;if(c)d.scrollBy({left:dir*(c.offsetWidth+18),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+$('dprev').addEventListener('click',()=>slide(-1));$('dnext').addEventListener('click',()=>slide(1));
+$('deals').addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();slide(1)}if(e.key==='ArrowLeft'){e.preventDefault();slide(-1)}});
+drawPk();
+document.addEventListener('click',e=>{const h=e.target.closest('.heart');if(h)h.setAttribute('aria-pressed',h.getAttribute('aria-pressed')==='true'?'false':'true')});
+
+/* ---------- fleet + calculator ---------- */
+let svc='lepas';
+const calc=()=>{
+  const v=V[+$('c-v').value],d=Math.max(1,Math.min(30,+$('c-d').value||1)),air=$('c-air').checked;
+  const per=price(v,svc),tot=per*d+(air?50000:0);
+  $('c-total').textContent=rp(tot);
+  $('c-break').textContent=`${v.n}: ${rp(per)} × ${d} hari`+(svc==='driver'?' (termasuk driver)':'')+(air?' + antar-jemput':'');
+  const t=$('c-t').value;
+  $('c-wa').href=waLink(`Halo Lombok Wisata, saya mau ${SV[svc].t.toLowerCase()}: ${v.n} selama ${d} hari${t?' mulai '+t:''}${air?', antar di bandara':''}. Estimasi ${rp(tot)}. Apakah tersedia?`);
+};
+const drawRent=()=>{
+  $('rtabs').innerHTML=Object.keys(SV).map(k=>`<button type="button" aria-pressed="${k===svc}" data-s="${k}">${SV[k].s}</button>`).join('');
+  $('fleet').innerHTML=list(svc).map(v=>`<article class="car"><div class="pic">${carCard(v)}${v.tag?`<span class="badge">${v.tag}</span>`:''}</div><div class="in"><h3>${v.n}</h3><div class="spec">${v.x.map(s=>`<span>${s}</span>`).join('')}<span>${svc==='driver'?'Dengan driver':svc==='lepas'?'Lepas kunci':'Helm disediakan'}</span></div><div class="pr">${rp(price(v,svc))} <small>/hari</small></div><div class="row"><button type="button" class="btn dark arr" data-pick="${V.indexOf(v)}">Pilih</button><button type="button" class="heart" aria-pressed="false" aria-label="Simpan ${v.n}">${heart}</button></div></div></article>`).join('');
+  $('c-s').value=svc;
+  const cur=$('c-v').selectedOptions[0]?.textContent;
+  $('c-v').innerHTML=list(svc).map(v=>`<option value="${V.indexOf(v)}">${v.n}</option>`).join('');
+  const keep=[...$('c-v').options].find(o=>o.textContent===cur);if(keep)$('c-v').value=keep.value;
+  $('c-info').textContent=SV[svc].info;
+  calc();
+};
+const setSvc=s=>{if(SV[s]){svc=s;drawRent()}};
+$('rtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setSvc(b.dataset.s)});
+$('fleet').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(b){$('c-v').value=b.dataset.pick;calc();$('calc').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});$('c-d').focus({preventScroll:true})}});
+$('c-s').addEventListener('input',()=>setSvc($('c-s').value));
+['c-v','c-d','c-t','c-air'].forEach(i=>$(i).addEventListener('input',calc));
+document.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(a)setSvc(a.dataset.svc)});
+drawRent();
+
+/* ---------- about art: mobil di jalan pantai menuju Rinjani ---------- */
+
+/* ---------- features ---------- */
+$('feat').innerHTML=[['map','Itinerary bisa custom'],['key','Mobil & motor siap pakai'],['chat','Admin responsif via WhatsApp'],['plane','Antar-jemput bandara & hotel']].map(([i,t])=>`<li>${ico(i)}${t}</li>`).join('');
+
+/* ---------- destinations mosaic ---------- */
+const D=[
+  {img:'gili-sekotong',n:'Gili Sekotong',x:'Pulau-pulau kecil berpasir putih di barat daya Lombok, cocok untuk snorkeling dan hopping island.'},
+  {img:'tanjung-aan',n:'Tanjung Aan',x:'Mandalika, Lombok Tengah'},
+  {img:'bukit-merese',n:'Bukit Merese',x:'Sunset terbaik di selatan'},
+  {img:'rinjani',n:'Gunung Rinjani',x:'Danau Segara Anak, 3.726 mdpl'},
+  {img:'perahu-pantai',n:'Pantai Senggigi',x:'Lombok Barat'},
+  {k:'fall',p:'green',n:'Air Terjun Tiu Kelep',x:'Senaru, Lombok Utara'},
+  {k:'hut',p:'gold',n:'Desa Sade',x:'Kampung adat Sasak'},
+];
+const pic=(d,W,H)=>d.img?`<img class="photo" src="img/${d.img}.jpg" alt="" loading="lazy">`:scene(d.k,d.p,W,H);
+$('mosaic').innerHTML=D.map((d,i)=>i===0?`<div class="ds big">${pic(d,300,520)}<b>${d.n}</b><p>${d.x}</p><a class="btn" href="#paket">Lihat paket Gili</a></div>`:`<div class="ds">${pic(d,300,260)}<b>${d.n}</b><span>${d.x}</span></div>`).join('');
+
+/* ---------- how-to band art ---------- */
+$('cta-car').innerHTML=mpv('#e9ecef');
+
+/* ---------- faq ---------- */
+$('fq').innerHTML=[
+  ['Apakah bisa dijemput di bandara?','Bisa. Driver atau kendaraan sewa menunggu di Bandara Internasional Lombok sesuai jadwal kedatangan Anda.'],
+  ['Syarat sewa mobil atau motor lepas kunci?','KTP dan SIM yang masih berlaku sesuai jenis kendaraan (SIM A untuk mobil, SIM C untuk motor).'],
+  ['Berapa DP yang harus dibayar?','DP 30% untuk mengunci jadwal. Sisanya dibayar saat tiba di Lombok, tunai atau transfer.'],
+  ['Bagaimana jika cuaca buruk atau penyeberangan ke Gili ditutup?','Jadwal dipindah ke hari lain atau diganti destinasi darat.'],
+  ['Apakah bisa buat paket sendiri?','Bisa. Ceritakan tanggal, jumlah orang dan tempat yang ingin dikunjungi, admin susunkan itinerary dan harganya.'],
+].map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* ---------- booking form ---------- */
+$('b-int').innerHTML=['Sewa mobil lepas kunci','Sewa mobil + driver','Sewa motor',...P.map(p=>'Paket: '+p.t),'Paket custom'].map(t=>`<option>${t}</option>`).join('');
+$('pesan').addEventListener('submit',e=>{
+  e.preventDefault();
+  const t=`Halo Lombok Wisata, saya ${$('b-name').value}.\nMinat: ${$('b-int').value}\nTanggal tiba: ${$('b-date').value||'-'}\nJumlah orang: ${$('b-pax').value}\nCatatan: ${$('b-note').value||'-'}`;
+  const m=$('b-msg');m.style.display='block';
+  m.textContent='Pesan siap dikirim ke WhatsApp 0812-555-0100:\n\n'+t;
+  const a=document.createElement('a');a.href=waLink(t);a.target='_blank';a.rel='noopener';a.className='btn';a.style.marginTop='10px';a.textContent='Buka WhatsApp';
+  m.append(document.createElement('br'),a);
+});
+
+/* ---------- finder ---------- */
+const ST=[['paket','Paket wisata','<path d="M9 3 3 5v16l6-2 6 2 6-2V3l-6 2Zm0 2.2 6 2v13.6l-6-2Z"/>'],['lepas','Mobil lepas kunci','<path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v5h-2v2h-3v-2H8v2H5v-2H3v-5a2 2 0 0 1 2-2Zm2.2 0h9.6l-1-3H8.2ZM7 15.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm10 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/>'],['driver','Mobil + driver','<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2a8 8 0 0 1 7.7 6H4.3A8 8 0 0 1 12 4Zm-8 8h4a4 4 0 0 1 3 3.9V20A8 8 0 0 1 4 12Zm9 8v-4.1A4 4 0 0 1 16 12h4a8 8 0 0 1-7 8Z"/>'],['motor','Sewa motor','<path d="M5 18a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm14 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6ZM14 5h3l2 7h-2.2l-1-3.4L13 13H9.5l-2-3H5V8h3.5l1.5 2.3L13.2 7H14Z"/>']];
+const drawST=()=>{$('stabs').innerHTML=ST.map(([v,t,d])=>`<button type="button" data-v="${v}" aria-pressed="${$('f-type').value===v}"><i><svg viewBox="0 0 24 24" fill="currentColor">${d}</svg></i>${t}</button>`).join('')};
+$('stabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('f-type').value=b.dataset.v;drawST()}});
+drawST();
+$('finder').addEventListener('submit',e=>{e.preventDefault();const f=$('f-type').value;if(f!=='paket'){setSvc(f);if($('f-date').value)$('c-t').value=$('f-date').value;calc()}location.hash=f==='paket'?'paket':'sewa';});
+const hi=waLink('Halo Lombok Wisata, saya mau tanya paket wisata / sewa kendaraan.');
+$('wa-float').href=hi;$('cta-wa').href=hi;
+
+/* ---------- header jadi solid setelah hero ---------- */
+
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
