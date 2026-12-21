@@ -217,8 +217,9 @@ form.book .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .contacts span{display:inline-flex;align-items:center;gap:10px;font-size:15px}
 .contacts svg{width:38px;height:38px;padding:9px;border-radius:50%;background:rgba(255,255,255,.15)}
 .cta-band .btn{background:var(--orange);box-shadow:none}
-.cta-car{width:100%;max-width:460px;justify-self:end}
-@media(max-width:860px){.cta-band .in{grid-template-columns:1fr}.cta-car{justify-self:center;max-width:340px}}
+.cta-pic{justify-self:end;width:100%;max-width:480px;background:#fff;border-radius:22px;padding:10px;box-shadow:0 24px 50px rgba(2,20,70,.35);transform:rotate(2deg)}
+.cta-pic img{display:block;width:100%;height:auto}
+@media(max-width:860px){.cta-band .in{grid-template-columns:1fr}.cta-pic{justify-self:center;max-width:380px}}
 
 footer{background:var(--soft);color:var(--mute);padding-bottom:0}
 footer .wrap{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:30px}
@@ -358,7 +359,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--blue)}
         <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Mataram, Lombok</span>
       </div>
     </div>
-    <svg class="cta-car" id="cta-car" viewBox="0 0 270 120" aria-hidden="true"></svg>
+    <div class="cta-pic"><img src="img/armada-cta.jpg" width="503" height="157" alt="Armada mobil Lombok Wisata" loading="lazy"></div>
   </div>
 </div></section>
 
@@ -530,7 +531,6 @@ const pic=(d,W,H)=>d.img?`<img class="photo" src="img/${d.img}.jpg" alt="" loadi
 $('mosaic').innerHTML=D.map((d,i)=>i===0?`<div class="ds big">${pic(d,300,520)}<b>${d.n}</b><p>${d.x}</p><a class="btn" href="#paket">Lihat paket Gili</a></div>`:`<div class="ds">${pic(d,300,260)}<b>${d.n}</b><span>${d.x}</span></div>`).join('');
 
 /* ---------- how-to band art ---------- */
-$('cta-car').innerHTML=mpv('#e9ecef');
 
 /* ---------- faq ---------- */
 $('fq').innerHTML=[
