@@ -8,7 +8,7 @@
 <meta name="description" content="Paket wisata Lombok, Gili dan Rinjani, sewa mobil lepas kunci, sewa mobil + driver, dan sewa motor di Lombok. Antar-jemput bandara, pesan mudah lewat WhatsApp.">
 <meta property="og:title" content="Lombok Wisata: paket wisata & sewa kendaraan di Lombok">
 <meta property="og:description" content="Paket wisata Lombok, sewa mobil lepas kunci, mobil + driver, dan sewa motor.">
-<meta property="og:image" content="img/hero-mandalika.jpg">
+<meta property="og:image" content="img/hero-senggigi.jpg">
 <meta name="claude:search" content="Contoh website tour travel Lombok Wisata: paket wisata Lombok dan sekitarnya, sewa mobil lepas kunci, sewa mobil dengan driver dan sewa motor. Pengunjung melihat paket, memilih kendaraan, menghitung biaya sewa dan memesan lewat WhatsApp. Tampilan biru cerah dengan aksen oranye, foto Gili, Tanjung Aan, Bukit Merese dan Gunung Rinjani. Landing page biro perjalanan dan rental kendaraan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
@@ -60,8 +60,8 @@ nav a{text-decoration:none;padding:24px 0;border-bottom:3px solid transparent}na
 
 /* hero */
 .hero{position:relative;overflow:hidden;min-height:min(86vh,780px);display:flex;align-items:center;padding:56px max(5vw,16px) 150px}
-.hero>img.photo{object-position:center 60%;animation:kb 24s ease-out both}@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,16,52,.86) 0%,rgba(6,24,72,.66) 40%,rgba(6,24,72,.18) 70%,rgba(6,24,72,.05) 85%),linear-gradient(0deg,rgba(4,16,52,.55),rgba(4,16,52,0) 35%),linear-gradient(180deg,rgba(4,16,52,.35),rgba(4,16,52,0) 22%)}
+.hero>img.photo{object-position:center 55%;animation:kb 24s ease-out both}@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,16,52,.8) 0%,rgba(6,24,72,.55) 40%,rgba(6,24,72,.1) 68%,rgba(6,24,72,0) 85%),linear-gradient(0deg,rgba(4,16,52,.55),rgba(4,16,52,0) 35%),linear-gradient(180deg,rgba(4,16,52,.35),rgba(4,16,52,0) 22%)}
 .hero h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}.hero .in .tagline{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px)}.hero .in p.lead{color:#fff;opacity:.88}
 .hero .in{position:relative;width:100%;max-width:1240px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero .tagline{display:inline-flex;align-items:center;gap:10px;color:var(--blue);font-weight:700;font-size:15px;margin-bottom:16px;background:var(--tint);padding:6px 14px;border-radius:999px}
@@ -247,7 +247,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--blue)}
 </div></header>
 
 <section class="hero" id="top">
-  <img class="photo" src="img/hero-mandalika.jpg" alt="" fetchpriority="high">
+  <img class="photo" src="img/hero-senggigi.jpg" alt="" fetchpriority="high">
   <div class="shade"></div>
   <div class="in">
     <div>
@@ -416,7 +416,7 @@ const veh=v=>v.k==='mpv'?mpv(v.col):v.k==='hatch'?hatch(v.col):scoot(v.col,v.k==
 const carCard=v=>{const i=++uid;return `<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="cg${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe9f1"/><stop offset="1" stop-color="#fbe3bd"/></linearGradient></defs><rect width="320" height="200" fill="url(#cg${i})"/><circle cx="262" cy="46" r="18" fill="#fff3d0"/><path d="M-10 130L80 62l40 28 50-44 70 58 90-28v64H-10Z" fill="#8fb4a8" opacity=".55"/><path d="M0 140C80 124 220 128 320 136V200H0Z" fill="#4f8f62"/><rect y="152" width="320" height="48" fill="#5a6670"/><path d="M0 176h30m24 0h30m24 0h30m24 0h30m24 0h30m24 0h30" stroke="#f3e7b5" stroke-width="3"/><g transform="translate(25 52)">${veh(v)}</g></svg>`};
 
 /* ---------- hero cards ---------- */
-$('stack3').innerHTML=[['perahu-pantai','Senggigi'],['gili-sekotong','Gili Sekotong'],['rinjani','Rinjani']].map(([f,n])=>`<div class="ph"><img src="img/${f}.jpg" alt="${n}"><span>${n}</span></div>`).join('');
+$('stack3').innerHTML=[['tanjung-aan','Tanjung Aan'],['gili-sekotong','Gili Sekotong'],['rinjani','Rinjani']].map(([f,n])=>`<div class="ph"><img src="img/${f}.jpg" alt="${n}"><span>${n}</span></div>`).join('');
 
 /* ---------- icons ---------- */
 const I={
