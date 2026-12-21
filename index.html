@@ -133,6 +133,7 @@ input,select,textarea{font:16px "Plus Jakarta Sans",sans-serif;min-height:48px;p
 .car{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(14,27,61,.06)}
 .car .pic{position:relative;aspect-ratio:16/10}
 .car .pic>svg{position:absolute;inset:0;width:100%;height:100%}
+.car .pic{background:#eef3fb}
 .car .badge{top:12px;left:12px}
 .car .in{padding:16px 18px 18px;display:grid;gap:8px;flex:1}
 .spec{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px;color:var(--mute)}
@@ -491,7 +492,7 @@ const calc=()=>{
 };
 const drawRent=()=>{
   $('rtabs').innerHTML=Object.keys(SV).map(k=>`<button type="button" aria-pressed="${k===svc}" data-s="${k}">${SV[k].s}</button>`).join('');
-  $('fleet').innerHTML=list(svc).map(v=>`<article class="car"><div class="pic">${carCard(v)}${v.tag?`<span class="badge">${v.tag}</span>`:''}</div><div class="in"><h3>${v.n}</h3><div class="spec">${v.x.map(s=>`<span>${s}</span>`).join('')}<span>${svc==='driver'?'Dengan driver':svc==='lepas'?'Lepas kunci':'Helm disediakan'}</span></div><div class="pr">${rp(price(v,svc))} <small>/hari</small></div><div class="row"><button type="button" class="btn dark arr" data-pick="${V.indexOf(v)}">Pilih</button><button type="button" class="heart" aria-pressed="false" aria-label="Simpan ${v.n}">${heart}</button></div></div></article>`).join('');
+  $('fleet').innerHTML=list(svc).map(v=>`<article class="car"><div class="pic">${v.img?`<img class="photo" src="img/unit/${v.img}" alt="${v.n}" loading="lazy">`:carCard(v)}${v.tag?`<span class="badge">${v.tag}</span>`:''}</div><div class="in"><h3>${v.n}</h3><div class="spec">${v.x.map(s=>`<span>${s}</span>`).join('')}<span>${svc==='driver'?'Dengan driver':svc==='lepas'?'Lepas kunci':'Helm disediakan'}</span></div><div class="pr">${rp(price(v,svc))} <small>/hari</small></div><div class="row"><button type="button" class="btn dark arr" data-pick="${V.indexOf(v)}">Pilih</button><button type="button" class="heart" aria-pressed="false" aria-label="Simpan ${v.n}">${heart}</button></div></div></article>`).join('');
   $('c-s').value=svc;
   const cur=$('c-v').selectedOptions[0]?.textContent;
   $('c-v').innerHTML=list(svc).map(v=>`<option value="${V.indexOf(v)}">${v.n}</option>`).join('');
