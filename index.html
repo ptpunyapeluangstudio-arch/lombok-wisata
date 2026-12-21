@@ -453,7 +453,7 @@ const heart='<svg viewBox="0 0 24 24" fill="currentColor" stroke-width="2"><path
 const P=[
   {c:'Gili',k:'island',pl:'gold',img:'perahu-pantai',t:'Snorkeling 3 Gili',d:'1 hari',p:450000,tag:'Terlaris',inc:'Kapal, alat snorkel, makan siang'},
   {c:'Lombok',k:'hill',pl:'gold',img:'tanjung-aan',t:'Lombok Selatan & Mandalika',d:'1 hari',p:375000,inc:'Desa Sade, Kuta, Tanjung Aan, Merese'},
-  {c:'Lombok',k:'fall',pl:'green',t:'Air Terjun & Tetebatu',d:'1 hari',p:400000,inc:'Benang Kelambu, sawah Tetebatu'},
+  {c:'Lombok',k:'fall',pl:'green',img:'tiu-kelep',t:'Air Terjun & Tetebatu',d:'1 hari',p:400000,inc:'Benang Kelambu, sawah Tetebatu'},
   {c:'Paket menginap',k:'island',pl:'dusk',img:'gili-sekotong',t:'Lombok Explore 3H2M',d:'3 hari 2 malam',p:1850000,tag:'Rekomendasi',inc:'Hotel, mobil + driver, tour Gili'},
   {c:'Paket menginap',k:'bay',pl:'pink',img:'bukit-sunset',t:'Honeymoon Lombok 4H3M',d:'4 hari 3 malam',p:4900000,inc:'Resor Gili & Senggigi, dinner'},
   {c:'Rinjani',k:'peak',pl:'dusk',img:'rinjani',t:'Trekking Rinjani via Sembalun',d:'3 hari 2 malam',p:2400000,inc:'Guide, porter, tenda, makan'},
@@ -523,8 +523,8 @@ const D=[
   {img:'bukit-merese',n:'Bukit Merese',x:'Sunset terbaik di selatan'},
   {img:'rinjani',n:'Gunung Rinjani',x:'Danau Segara Anak, 3.726 mdpl'},
   {img:'perahu-pantai',n:'Pantai Senggigi',x:'Lombok Barat'},
-  {k:'fall',p:'green',n:'Air Terjun Tiu Kelep',x:'Senaru, Lombok Utara'},
-  {k:'hut',p:'gold',n:'Desa Sade',x:'Kampung adat Sasak'},
+  {img:'tiu-kelep',n:'Air Terjun Tiu Kelep',x:'Senaru, Lombok Utara'},
+  {img:'desa-sade',n:'Desa Sade',x:'Kampung adat Sasak'},
 ];
 const pic=(d,W,H)=>d.img?`<img class="photo" src="img/${d.img}.jpg" alt="" loading="lazy">`:scene(d.k,d.p,W,H);
 $('mosaic').innerHTML=D.map((d,i)=>i===0?`<div class="ds big">${pic(d,300,520)}<b>${d.n}</b><p>${d.x}</p><a class="btn" href="#paket">Lihat paket Gili</a></div>`:`<div class="ds">${pic(d,300,260)}<b>${d.n}</b><span>${d.x}</span></div>`).join('');
