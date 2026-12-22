@@ -22,8 +22,8 @@
 <g stroke="#bcd5f7" stroke-width="2" opacity=".7"><path d="M110 296h580M110 322h580"/><path d="M150 270v78M190 270v78M230 270v78M270 270v78M310 270v78M350 270v78M390 270v78M430 270v78M470 270v78M510 270v78M550 270v78M590 270v78M630 270v78M670 270v78"/></g>
 <path d="M60 254C230 200 570 200 740 254l-6 10C570 214 230 214 66 264Z" fill="url(#roof)"/>
 <path d="M60 254C230 200 570 200 740 254" stroke="#b8cbe4" stroke-width="2" fill="none"/>
-<rect x="160" y="230" width="220" height="30" rx="6" fill="#0e2a6e"/>
-<text x="270" y="251" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#fff">BANDARA LOMBOK</text>
+<rect x="110" y="230" width="220" height="30" rx="6" fill="#0e2a6e"/>
+<text x="220" y="251" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#fff">BANDARA LOMBOK</text>
 <g fill="#eef4fb"><rect x="150" y="348" width="8" height="14"/><rect x="390" y="348" width="8" height="14"/><rect x="640" y="348" width="8" height="14"/></g>
 </g>
 <!-- palms -->

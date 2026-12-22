@@ -94,9 +94,9 @@ input,select,textarea{font:16px "DM Sans",sans-serif;min-height:48px;padding:10p
 /* airport banner */
 .air-band{padding-top:0}
 .ab{position:relative;overflow:hidden;border-radius:28px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:#f4f9ff;box-shadow:0 24px 50px rgba(14,42,110,.14)}
-.ab .scene{position:absolute;top:0;right:0;bottom:0;width:62%;height:100%;object-fit:cover;object-position:center bottom}
-.ab .fade{position:absolute;top:0;bottom:0;left:0;width:56%;background:linear-gradient(90deg,#f4f9ff 0%,#f4f9ff 68%,rgba(244,249,255,0))}
-.ab .txt{position:relative;padding:48px 0 34px clamp(24px,4vw,56px)}
+.ab .vis{position:relative;align-self:center;margin:30px clamp(20px,3vw,40px) 30px 0;border-radius:22px;overflow:hidden;aspect-ratio:800/520;box-shadow:0 14px 34px rgba(14,42,110,.16)}
+.ab .scene{display:block;width:100%;height:100%;object-fit:cover}
+.ab .txt{position:relative;padding:48px 28px 34px clamp(24px,4vw,56px)}
 .ab h2{font-size:clamp(32px,3.6vw,48px)}
 .ab h2 em{font-style:italic;color:var(--orange)}
 .ab .pill{display:inline-flex;align-items:center;gap:8px;margin:16px 0 22px;padding:8px 16px;border-radius:999px;background:#ffc53d;color:#0e2a6e;font-weight:700;font-size:15px}
@@ -105,13 +105,13 @@ input,select,textarea{font:16px "DM Sans",sans-serif;min-height:48px;padding:10p
 .ab li{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;color:#0e2a6e}
 .ab li svg{flex:none;width:44px;height:44px;padding:11px;border-radius:50%;background:#fff;color:var(--blue);box-shadow:0 6px 16px rgba(20,99,243,.12)}
 .ab .acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
-.ab .abcar{position:relative;align-self:end;justify-self:center;width:min(360px,72%);height:auto;margin:40px 40px 18px 0;justify-self:end;filter:drop-shadow(0 18px 14px rgba(14,42,110,.32))}
+.ab .abcar{position:absolute;right:4%;bottom:5%;width:54%;height:auto;filter:drop-shadow(0 14px 12px rgba(14,42,110,.3))}
 .ab .routes{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:18px clamp(24px,4vw,56px);background:linear-gradient(90deg,#0a2a78,#1463f3);color:#fff}
 .ab .routes b{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:#ffd166}
 .ab .routes span{font-size:15px}.ab .routes span strong{font-weight:700;margin-left:6px}
 .ab .routes small{margin-left:auto;font-size:13px;opacity:.75;font-family:"DM Serif Display",Georgia,serif;font-style:italic;font-size:17px}
-@media(max-width:1180px){.ab{grid-template-columns:1fr}.ab .scene{position:relative;grid-row:2;grid-column:1;width:100%;height:clamp(260px,36vw,330px)}.ab .fade{display:none}.ab .txt{padding:44px clamp(24px,4vw,56px) 28px}.ab .abcar{grid-row:2;grid-column:1;align-self:end;justify-self:end;margin:0 6% 10px 0;width:min(360px,56%)}.ab .routes small{margin-left:0;flex-basis:100%}}
-@media(max-width:520px){.ab ul{grid-template-columns:1fr}.ab .routes{gap:8px 18px}.ab .routes span{flex-basis:calc(50% - 9px)}.ab .abcar{width:64%;justify-self:end;margin-right:8px}}
+@media(max-width:900px){.ab{grid-template-columns:1fr}.ab .txt{padding:44px clamp(24px,4vw,56px) 24px}.ab .vis{margin:0 clamp(16px,4vw,56px) 28px;max-width:600px}.ab .routes small{margin-left:0;flex-basis:100%}}
+@media(max-width:520px){.ab ul{grid-template-columns:1fr}.ab .routes{gap:8px 18px}.ab .routes span{flex-basis:calc(50% - 9px)}.ab .vis{aspect-ratio:4/3}.ab .abcar{width:66%}}
 /* trust tiles */
 .trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:calc(1240px + 10vw);margin:36px auto 0;padding-inline:max(5vw,16px)}
 .trust div{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
@@ -297,8 +297,6 @@ footer a{text-decoration:none}footer a:hover{color:var(--blue)}
 </div></section>
 
 <section class="band air-band" id="bandara" aria-label="Antar-jemput bandara"><div class="wrap"><div class="ab">
-  <img class="scene" src="img/bandara.svg" alt="" loading="lazy">
-  <div class="fade"></div>
   <div class="txt">
     <p class="kick">Layanan bandara</p>
     <h2>Antar-jemput <em>Bandara Lombok</em></h2>
@@ -306,7 +304,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--blue)}
     <ul id="ab-feat"></ul>
     <div class="acts"><a class="btn orange arr" id="ab-wa" target="_blank" rel="noopener">Pesan antar-jemput</a></div>
   </div>
-  <img class="abcar" src="img/avanza-cut.webp" alt="Toyota Avanza untuk antar-jemput bandara" width="667" height="415" loading="lazy">
+  <div class="vis"><img class="scene" src="img/bandara.svg" alt="Ilustrasi Bandara Internasional Lombok" loading="lazy"><img class="abcar" src="img/avanza-cut.webp" alt="Toyota Avanza untuk antar-jemput bandara" width="667" height="415" loading="lazy"></div>
   <div class="routes"><b>Estimasi dari bandara</b><span>Kuta Mandalika<strong>± 30 mnt</strong></span><span>Mataram<strong>± 1 jam</strong></span><span>Senggigi<strong>± 1,5 jam</strong></span><span>Bangsal<strong>± 2 jam</strong></span><small>Perjalanan nyaman dimulai dari bandara</small></div>
 </div></div></section>
 
