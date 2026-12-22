@@ -333,7 +333,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--blue)}
     <label>Tanggal ambil<input id="c-t" type="date"></label>
     <div class="tot"><small>Estimasi total</small><b id="c-total">Rp 0</b><small id="c-break"></small></div>
     <div class="opts">
-      <label class="check"><input id="c-air" type="checkbox" checked> Antar-jemput di bandara (+Rp 50.000)</label>
+      <label class="check"><input id="c-air" type="checkbox" checked> Antar-jemput bandara (harga sesuai tujuan)</label>
       <p id="c-info"></p>
       <a class="btn arr" id="c-wa" href="#" target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
     </div>
@@ -496,9 +496,9 @@ const heart='<svg viewBox="0 0 24 24" fill="currentColor" stroke-width="2"><path
 
 /* ---------- packages (contoh) ---------- */
 const P=[
-  {c:'Gili',k:'island',pl:'gold',img:'perahu-pantai',t:'Snorkeling 3 Gili',d:'1 hari',p:450000,tag:'Terlaris',inc:'Kapal, alat snorkel, makan siang'},
-  {c:'Lombok',k:'hill',pl:'gold',img:'tanjung-aan',t:'Lombok Selatan & Mandalika',d:'1 hari',p:375000,inc:'Desa Sade, Kuta, Tanjung Aan, Merese'},
-  {c:'Lombok',k:'fall',pl:'green',img:'tiu-kelep',t:'Air Terjun & Tetebatu',d:'1 hari',p:400000,inc:'Benang Kelambu, sawah Tetebatu'},
+  {c:'Gili',k:'island',pl:'gold',img:'perahu-pantai',t:'Snorkeling 3 Gili',d:'1 hari',p:650000,tag:'Terlaris',inc:'Kapal, alat snorkel, makan siang'},
+  {c:'Lombok',k:'hill',pl:'gold',img:'tanjung-aan',t:'Lombok Selatan & Mandalika',d:'1 hari',p:450000,inc:'Desa Sade, Kuta, Tanjung Aan, Merese'},
+  {c:'Lombok',k:'fall',pl:'green',img:'tiu-kelep',t:'Air Terjun & Tetebatu',d:'1 hari',p:450000,inc:'Benang Kelambu, sawah Tetebatu'},
   {c:'Paket menginap',k:'island',pl:'dusk',img:'gili-sekotong',t:'Lombok Explore 3H2M',d:'3 hari 2 malam',p:1850000,tag:'Rekomendasi',inc:'Hotel, mobil + driver, tour Gili'},
   {c:'Paket menginap',k:'bay',pl:'pink',img:'bukit-sunset',t:'Honeymoon Lombok 4H3M',d:'4 hari 3 malam',p:4900000,inc:'Resor Gili & Senggigi, dinner'},
   {c:'Rinjani',k:'peak',pl:'dusk',img:'rinjani',t:'Trekking Rinjani via Sembalun',d:'3 hari 2 malam',p:2400000,inc:'Guide, porter, tenda, makan'},
@@ -531,11 +531,11 @@ document.addEventListener('click',e=>{const h=e.target.closest('.heart');if(h)h.
 let svc='lepas';
 const calc=()=>{
   const v=V[+$('c-v').value],d=Math.max(1,Math.min(30,+$('c-d').value||1)),air=$('c-air').checked;
-  const per=price(v,svc),tot=per*d+(air?50000:0);
+  const per=price(v,svc),tot=per*d;
   $('c-total').textContent=rp(tot);
-  $('c-break').textContent=`${v.n}: ${rp(per)} × ${d} hari`+(svc==='driver'?' (termasuk driver)':'')+(air?' + antar-jemput':'');
+  $('c-break').textContent=`${v.n}: ${rp(per)} × ${d} hari`+(svc==='driver'?' (termasuk driver)':'')+(air?' · antar-jemput bandara dikonfirmasi admin':'');
   const t=$('c-t').value;
-  $('c-wa').href=waLink(`Halo Lombok Wisata, saya mau ${SV[svc].t.toLowerCase()}: ${v.n} selama ${d} hari${t?' mulai '+t:''}${air?', antar di bandara':''}. Estimasi ${rp(tot)}. Apakah tersedia?`);
+  $('c-wa').href=waLink(`Halo Lombok Wisata, saya mau ${SV[svc].t.toLowerCase()}: ${v.n} selama ${d} hari${t?' mulai '+t:''}${air?', plus antar-jemput bandara (mohon info harganya)':''}. Estimasi sewa ${rp(tot)}. Apakah tersedia?`);
 };
 const drawRent=()=>{
   $('rtabs').innerHTML=Object.keys(SV).map(k=>`<button type="button" aria-pressed="${k===svc}" data-s="${k}">${SV[k].s}</button>`).join('');
@@ -579,7 +579,7 @@ $('mosaic').innerHTML=D.map((d,i)=>i===0?`<div class="ds big">${pic(d,300,520)}<
 
 /* ---------- faq ---------- */
 $('fq').innerHTML=[
-  ['Apakah bisa dijemput di bandara?','Bisa. Driver atau kendaraan sewa menunggu di Bandara Internasional Lombok sesuai jadwal kedatangan Anda.'],
+  ['Apakah bisa dijemput di bandara?','Bisa. Driver atau kendaraan sewa menunggu di Bandara Internasional Lombok sesuai jadwal kedatangan Anda. Biaya antar-jemput menyesuaikan tujuan, admin akan menginfokan lewat WhatsApp.'],
   ['Syarat sewa mobil atau motor lepas kunci?','KTP dan SIM yang masih berlaku sesuai jenis kendaraan (SIM A untuk mobil, SIM C untuk motor).'],
   ['Berapa DP yang harus dibayar?','DP 30% untuk mengunci jadwal. Sisanya dibayar saat tiba di Lombok, tunai atau transfer.'],
   ['Bagaimana jika cuaca buruk atau penyeberangan ke Gili ditutup?','Jadwal dipindah ke hari lain atau diganti destinasi darat.'],
